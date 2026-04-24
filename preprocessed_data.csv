@@ -1,0 +1,1018 @@
+CELL_LINE_NAME,DRUG_NAME,MIN_CONC,MAX_CONC,PUTATIVE_TARGET,PATHWAY_NAME,LN_IC50
+Ca-Ski,Doxorubicin,0.004,1.024,Anthracycline,DNA replication,-3.021661
+SiHa,Doxorubicin,0.004,1.024,Anthracycline,DNA replication,2.14187
+HeLa,Doxorubicin,0.004,1.024,Anthracycline,DNA replication,-1.961332
+Ca-Ski,Etoposide,0.0625,16.0,TOP2,DNA replication,0.808761
+SiHa,Etoposide,0.0625,16.0,TOP2,DNA replication,4.988814
+HeLa,Etoposide,0.0625,16.0,TOP2,DNA replication,0.1806
+Ca-Ski,Gemcitabine,0.004,1.024,Pyrimidine antimetabolite,DNA replication,-4.43605
+SiHa,Gemcitabine,0.004,1.024,Pyrimidine antimetabolite,DNA replication,3.105546
+HeLa,Gemcitabine,0.004,1.024,Pyrimidine antimetabolite,DNA replication,-1.754192
+Ca-Ski,Mitomycin-C,0.0625,16.0,DNA crosslinker,DNA replication,-2.736095
+SiHa,Mitomycin-C,0.0625,16.0,DNA crosslinker,DNA replication,0.880661
+HeLa,Mitomycin-C,0.0625,16.0,DNA crosslinker,DNA replication,-1.194357
+Ca-Ski,Vinorelbine,0.00025,0.064,Microtubule destabiliser,Mitosis,-4.165959
+SiHa,Vinorelbine,0.00025,0.064,Microtubule destabiliser,Mitosis,-1.917017
+HeLa,Vinorelbine,0.00025,0.064,Microtubule destabiliser,Mitosis,-3.589262
+Ca-Ski,NSC-87877,0.0625,16.0,"SHP-1 (PTPN6), SHP-2 (PTPN11)",Other,5.359067
+SiHa,NSC-87877,0.0625,16.0,"SHP-1 (PTPN6), SHP-2 (PTPN11)",Other,4.454547
+HeLa,NSC-87877,0.0625,16.0,"SHP-1 (PTPN6), SHP-2 (PTPN11)",Other,4.502654
+Ca-Ski,Bicalutamide,0.004,1.024,AR,Hormone-related,2.698956
+SiHa,Bicalutamide,0.004,1.024,AR,Hormone-related,3.038154
+HeLa,Bicalutamide,0.004,1.024,AR,Hormone-related,2.207734
+Ca-Ski,QS11,0.04,10.24,ARFGAP1,Other,4.581951
+SiHa,QS11,0.04,10.24,ARFGAP1,Other,5.372565
+HeLa,QS11,0.04,10.24,ARFGAP1,Other,2.200427
+Ca-Ski,CP466722,0.0625,16.0,ATM,Genome integrity,1.727217
+SiHa,CP466722,0.0625,16.0,ATM,Genome integrity,5.282955
+HeLa,CP466722,0.0625,16.0,ATM,Genome integrity,2.897481
+Ca-Ski,Midostaurin,0.002,0.512,"PKC, PPK, FLT1, c-FGR, others",Other,-0.046571
+SiHa,Midostaurin,0.002,0.512,"PKC, PPK, FLT1, c-FGR, others",Other,1.618959
+HeLa,Midostaurin,0.002,0.512,"PKC, PPK, FLT1, c-FGR, others",Other,-0.590735
+Ca-Ski,CHIR-99021,0.01,2.56,"GSK3A, GSK3B",WNT signaling,3.537016
+SiHa,CHIR-99021,0.01,2.56,"GSK3A, GSK3B",WNT signaling,3.06517
+HeLa,CHIR-99021,0.01,2.56,"GSK3A, GSK3B",WNT signaling,2.207567
+Ca-Ski,Ponatinib,0.002,0.512,"ABL, PDGFRA, VEGFR2, FGFR1, SRC, TIE2, FLT3","Other, kinases",-0.852483
+SiHa,Ponatinib,0.002,0.512,"ABL, PDGFRA, VEGFR2, FGFR1, SRC, TIE2, FLT3","Other, kinases",1.920696
+HeLa,Ponatinib,0.002,0.512,"ABL, PDGFRA, VEGFR2, FGFR1, SRC, TIE2, FLT3","Other, kinases",0.130259
+Ca-Ski,AZD6482,0.02,5.12,PI3Kbeta,PI3K/MTOR signaling,0.553623
+SiHa,AZD6482,0.02,5.12,PI3Kbeta,PI3K/MTOR signaling,4.404931
+HeLa,AZD6482,0.02,5.12,PI3Kbeta,PI3K/MTOR signaling,2.932639
+Ca-Ski,JNK-9L,0.02,5.12,"JNK2, JNK3",JNK and p38 signaling,-0.473602
+SiHa,JNK-9L,0.02,5.12,"JNK2, JNK3",JNK and p38 signaling,0.288765
+HeLa,JNK-9L,0.02,5.12,"JNK2, JNK3",JNK and p38 signaling,-0.842723
+Ca-Ski,PF-562271,0.01,2.56,"FAK, FAK2",Cytoskeleton,2.171935
+SiHa,PF-562271,0.01,2.56,"FAK, FAK2",Cytoskeleton,3.573765
+HeLa,PF-562271,0.01,2.56,"FAK, FAK2",Cytoskeleton,1.739781
+Ca-Ski,HG6-64-1,0.02,5.12,BRAF,ERK MAPK signaling,-0.734193
+SiHa,HG6-64-1,0.02,5.12,BRAF,ERK MAPK signaling,1.248003
+HeLa,HG6-64-1,0.02,5.12,BRAF,ERK MAPK signaling,0.731296
+Ca-Ski,JQ1,0.01,2.56,"BRD2, BRD3, BRD4, BRDT",Chromatin other,-1.739237
+SiHa,JQ1,0.01,2.56,"BRD2, BRD3, BRD4, BRDT",Chromatin other,1.106512
+HeLa,JQ1,0.01,2.56,"BRD2, BRD3, BRD4, BRDT",Chromatin other,0.486769
+Ca-Ski,JQ12,0.02,5.12,"HDAC1, HDAC2",Chromatin histone acetylation,2.062003
+SiHa,JQ12,0.02,5.12,"HDAC1, HDAC2",Chromatin histone acetylation,2.612146
+HeLa,JQ12,0.02,5.12,"HDAC1, HDAC2",Chromatin histone acetylation,0.013454
+Ca-Ski,DMOG,15.625,4000.0,HIF-PH,Metabolism,5.255864
+SiHa,DMOG,15.625,4000.0,HIF-PH,Metabolism,6.519043
+HeLa,DMOG,15.625,4000.0,HIF-PH,Metabolism,5.516564
+Ca-Ski,FTI-277,0.004,1.024,Farnesyl-transferase (FNTA),Other,2.028
+SiHa,FTI-277,0.004,1.024,Farnesyl-transferase (FNTA),Other,3.020343
+HeLa,FTI-277,0.004,1.024,Farnesyl-transferase (FNTA),Other,2.030868
+Ca-Ski,OSU-03012,0.0625,16.0,PDK1 (PDPK1),Metabolism,1.983746
+SiHa,OSU-03012,0.0625,16.0,PDK1 (PDPK1),Metabolism,5.813274
+HeLa,OSU-03012,0.0625,16.0,PDK1 (PDPK1),Metabolism,0.963396
+Ca-Ski,Shikonin,0.0625,16.0,not defined,Other,-0.565495
+SiHa,Shikonin,0.0625,16.0,not defined,Other,1.563968
+HeLa,Shikonin,0.0625,16.0,not defined,Other,0.151966
+Ca-Ski,AKT inhibitor VIII,0.01,2.56,"AKT1, AKT2, AKT3",PI3K/MTOR signaling,1.011501
+SiHa,AKT inhibitor VIII,0.01,2.56,"AKT1, AKT2, AKT3",PI3K/MTOR signaling,3.039088
+HeLa,AKT inhibitor VIII,0.01,2.56,"AKT1, AKT2, AKT3",PI3K/MTOR signaling,2.765686
+Ca-Ski,Embelin,0.125,32.0,XIAP,Apoptosis regulation,3.178512
+SiHa,Embelin,0.125,32.0,XIAP,Apoptosis regulation,4.266425
+HeLa,Embelin,0.125,32.0,XIAP,Apoptosis regulation,2.129644
+Ca-Ski,FH535,0.125,32.0,"PPARgamma, PPARdelta",Other,2.567276
+SiHa,FH535,0.125,32.0,"PPARgamma, PPARdelta",Other,2.585988
+HeLa,FH535,0.125,32.0,"PPARgamma, PPARdelta",Other,0.619376
+Ca-Ski,PAC-1,0.01,2.56,"Procaspase-3, Procaspase-7",Apoptosis regulation,2.04395
+SiHa,PAC-1,0.01,2.56,"Procaspase-3, Procaspase-7",Apoptosis regulation,3.996137
+HeLa,PAC-1,0.01,2.56,"Procaspase-3, Procaspase-7",Apoptosis regulation,2.982076
+Ca-Ski,IPA-3,0.125,32.0,PAK1,Cytoskeleton,6.152334
+SiHa,IPA-3,0.125,32.0,PAK1,Cytoskeleton,6.548874
+HeLa,IPA-3,0.125,32.0,PAK1,Cytoskeleton,3.361432
+Ca-Ski,GSK650394,0.0625,16.0,"SGK2, SGK3","Other, kinases",2.831467
+SiHa,GSK650394,0.0625,16.0,"SGK2, SGK3","Other, kinases",5.843215
+HeLa,GSK650394,0.0625,16.0,"SGK2, SGK3","Other, kinases",1.615223
+Ca-Ski,BAY-61-3606,0.03125,8.0,SYK,"Other, kinases",1.621344
+SiHa,BAY-61-3606,0.03125,8.0,SYK,"Other, kinases",4.406791
+HeLa,BAY-61-3606,0.03125,8.0,SYK,"Other, kinases",2.131023
+Ca-Ski,5-Fluorouracil,0.125,32.0,Antimetabolite (DNA & RNA),Other,2.822531
+SiHa,5-Fluorouracil,0.125,32.0,Antimetabolite (DNA & RNA),Other,6.539316
+HeLa,5-Fluorouracil,0.125,32.0,Antimetabolite (DNA & RNA),Other,4.659916
+Ca-Ski,Thapsigargin,0.002,0.512,SERCA,Other,-3.775177
+SiHa,Thapsigargin,0.002,0.512,SERCA,Other,2.350155
+HeLa,Thapsigargin,0.002,0.512,SERCA,Other,-5.316794
+Ca-Ski,Obatoclax Mesylate,0.0625,16.0,"BCL2, BCL-XL, BCL-W, MCL1",Apoptosis regulation,-1.210587
+SiHa,Obatoclax Mesylate,0.0625,16.0,"BCL2, BCL-XL, BCL-W, MCL1",Apoptosis regulation,1.284564
+HeLa,Obatoclax Mesylate,0.0625,16.0,"BCL2, BCL-XL, BCL-W, MCL1",Apoptosis regulation,-0.592502
+Ca-Ski,BMS-754807,0.01,2.56,"IGF1R, IR",RTK signaling,1.116814
+SiHa,BMS-754807,0.01,2.56,"IGF1R, IR",RTK signaling,3.317124
+HeLa,BMS-754807,0.01,2.56,"IGF1R, IR",RTK signaling,-0.221889
+Ca-Ski,Linsitinib,0.01,2.56,IGF1R,IGF1R signaling,2.301757
+SiHa,Linsitinib,0.01,2.56,IGF1R,IGF1R signaling,2.863689
+HeLa,Linsitinib,0.01,2.56,IGF1R,IGF1R signaling,1.91963
+Ca-Ski,Bexarotene,0.03125,8.0,Retinioic X receptor (RXR) agonist,Other,3.166531
+SiHa,Bexarotene,0.03125,8.0,Retinioic X receptor (RXR) agonist,Other,4.185058
+HeLa,Bexarotene,0.03125,8.0,Retinioic X receptor (RXR) agonist,Other,3.183412
+Ca-Ski,Bleomycin,0.25,64.0,dsDNA break induction,DNA replication,0.123101
+SiHa,Bleomycin,0.25,64.0,dsDNA break induction,DNA replication,6.936293
+Ca-Ski,LFM-A13,0.0625,16.0,BTK,"Other, kinases",4.09747
+SiHa,LFM-A13,0.0625,16.0,BTK,"Other, kinases",4.320904
+HeLa,LFM-A13,0.0625,16.0,BTK,"Other, kinases",3.966225
+Ca-Ski,GW-2580,0.078125,20.0,CSF1R,RTK signaling,4.440018
+SiHa,GW-2580,0.078125,20.0,CSF1R,RTK signaling,5.82498
+HeLa,GW-2580,0.078125,20.0,CSF1R,RTK signaling,5.151931
+Ca-Ski,Luminespib,0.001,0.256,HSP90,Protein stability and degradation,-3.522311
+SiHa,Luminespib,0.001,0.256,HSP90,Protein stability and degradation,0.246096
+HeLa,Luminespib,0.001,0.256,HSP90,Protein stability and degradation,-2.941407
+Ca-Ski,Phenformin,15.625,4000.0,Biguanide agent,Other,6.970376
+SiHa,Phenformin,15.625,4000.0,Biguanide agent,Other,4.976938
+HeLa,Phenformin,15.625,4000.0,Biguanide agent,Other,6.417472
+Ca-Ski,Bryostatin 1,3.1e-05,0.008,PKC,Other,-3.602679
+SiHa,Bryostatin 1,3.1e-05,0.008,PKC,Other,-4.019634
+HeLa,Bryostatin 1,3.1e-05,0.008,PKC,Other,-3.546091
+Ca-Ski,Pazopanib,0.03125,8.0,"CSF1R, KIT,  PDGFRA, PDGFRB",RTK signaling,3.441336
+SiHa,Pazopanib,0.03125,8.0,"CSF1R, KIT,  PDGFRA, PDGFRB",RTK signaling,4.032045
+HeLa,Pazopanib,0.03125,8.0,"CSF1R, KIT,  PDGFRA, PDGFRB",RTK signaling,2.591949
+Ca-Ski,Dacinostat,0.004,1.024,HDAC1,Chromatin histone acetylation,-3.038251
+SiHa,Dacinostat,0.004,1.024,HDAC1,Chromatin histone acetylation,1.033276
+HeLa,Dacinostat,0.004,1.024,HDAC1,Chromatin histone acetylation,-2.168348
+Ca-Ski,Epothilone B,0.000125,0.032,Microtubule stabiliser,Mitosis,-5.748803
+SiHa,Epothilone B,0.000125,0.032,Microtubule stabiliser,Mitosis,-2.979751
+HeLa,Epothilone B,0.000125,0.032,Microtubule stabiliser,Mitosis,-6.952727
+Ca-Ski,GSK1904529A,0.004,1.024,"IGF1R, IR",RTK signaling,2.675806
+SiHa,GSK1904529A,0.004,1.024,"IGF1R, IR",RTK signaling,3.090406
+HeLa,GSK1904529A,0.004,1.024,"IGF1R, IR",RTK signaling,2.235451
+Ca-Ski,BMS-345541,0.0625,16.0,"IKK1, IKK2","Other, kinases",1.480656
+SiHa,BMS-345541,0.0625,16.0,"IKK1, IKK2","Other, kinases",5.521024
+HeLa,BMS-345541,0.0625,16.0,"IKK1, IKK2","Other, kinases",2.891358
+Ca-Ski,Tipifarnib,0.0625,16.0,Farnesyl-transferase (FNTA),Other,1.746996
+SiHa,Tipifarnib,0.0625,16.0,Farnesyl-transferase (FNTA),Other,3.278519
+HeLa,Tipifarnib,0.0625,16.0,Farnesyl-transferase (FNTA),Other,1.401214
+Ca-Ski,Avagacestat,0.04,10.24,"Amyloid beta20, Amyloid beta40",Other,4.512852
+SiHa,Avagacestat,0.04,10.24,"Amyloid beta20, Amyloid beta40",Other,5.312124
+HeLa,Avagacestat,0.04,10.24,"Amyloid beta20, Amyloid beta40",Other,4.364216
+Ca-Ski,Ruxolitinib,0.020469,5.24,"JAK1, JAK2","Other, kinases",4.11408
+SiHa,Ruxolitinib,0.020469,5.24,"JAK1, JAK2","Other, kinases",4.709395
+HeLa,Ruxolitinib,0.020469,5.24,"JAK1, JAK2","Other, kinases",3.720149
+Ca-Ski,AS601245,0.03125,8.0,"JNK1, JNK2, JNK2",JNK and p38 signaling,2.701123
+SiHa,AS601245,0.03125,8.0,"JNK1, JNK2, JNK2",JNK and p38 signaling,5.16258
+HeLa,AS601245,0.03125,8.0,"JNK1, JNK2, JNK2",JNK and p38 signaling,1.222511
+Ca-Ski,Ispinesib Mesylate,0.0005,0.128,KSP,Mitosis,-4.342001
+SiHa,Ispinesib Mesylate,0.0005,0.128,KSP,Mitosis,0.592551
+HeLa,Ispinesib Mesylate,0.0005,0.128,KSP,Mitosis,-2.242923
+Ca-Ski,TL-2-105,0.04,10.24,not defined,Other,0.966526
+SiHa,TL-2-105,0.04,10.24,not defined,Other,4.966782
+HeLa,TL-2-105,0.04,10.24,not defined,Other,3.647892
+Ca-Ski,AT-7519,0.04,10.24,"CDK1, CDK2, CDK4, CDK6, CDK9",Cell cycle,-1.321497
+SiHa,AT-7519,0.04,10.24,"CDK1, CDK2, CDK4, CDK6, CDK9",Cell cycle,3.058585
+HeLa,AT-7519,0.04,10.24,"CDK1, CDK2, CDK4, CDK6, CDK9",Cell cycle,2.322705
+Ca-Ski,TAK-715,0.078125,20.0,"p38alpha, p38beta",JNK and p38 signaling,2.616944
+SiHa,TAK-715,0.078125,20.0,"p38alpha, p38beta",JNK and p38 signaling,5.885747
+HeLa,TAK-715,0.078125,20.0,"p38alpha, p38beta",JNK and p38 signaling,3.527267
+Ca-Ski,BX-912,0.04,10.24,PDK1 (PDPK1),Metabolism,0.913357
+SiHa,BX-912,0.04,10.24,PDK1 (PDPK1),Metabolism,4.621085
+HeLa,BX-912,0.04,10.24,PDK1 (PDPK1),Metabolism,3.114318
+Ca-Ski,ZSTK474,0.02,10.24,PI3K (class 1),PI3K/MTOR signaling,-1.354008
+SiHa,ZSTK474,0.02,10.24,PI3K (class 1),PI3K/MTOR signaling,3.967321
+HeLa,ZSTK474,0.02,10.24,PI3K (class 1),PI3K/MTOR signaling,2.47189
+Ca-Ski,AS605240,0.078125,20.0,PI3Kgamma,PI3K/MTOR signaling,1.945243
+SiHa,AS605240,0.078125,20.0,PI3Kgamma,PI3K/MTOR signaling,6.074168
+HeLa,AS605240,0.078125,20.0,PI3Kgamma,PI3K/MTOR signaling,3.560302
+Ca-Ski,Genentech Cpd 10,0.04,10.24,"AURKA, AURKB",Mitosis,-0.65255
+SiHa,Genentech Cpd 10,0.04,10.24,"AURKA, AURKB",Mitosis,5.275089
+HeLa,Genentech Cpd 10,0.04,10.24,"AURKA, AURKB",Mitosis,1.928009
+Ca-Ski,GSK1070916,0.01,10.24,"AURKA, AURKC",Mitosis,-1.871207
+SiHa,GSK1070916,0.01,10.24,"AURKA, AURKC",Mitosis,4.469897
+HeLa,GSK1070916,0.01,10.24,"AURKA, AURKC",Mitosis,2.284745
+Ca-Ski,AKT inhibitor VIII,0.04,10.24,"AKT1, AKT2, AKT3",PI3K/MTOR signaling,0.03622
+SiHa,AKT inhibitor VIII,0.04,10.24,"AKT1, AKT2, AKT3",PI3K/MTOR signaling,5.271112
+HeLa,AKT inhibitor VIII,0.04,10.24,"AKT1, AKT2, AKT3",PI3K/MTOR signaling,3.509804
+Ca-Ski,Enzastaurin,0.078125,20.0,PKCB,"Other, kinases",0.329905
+SiHa,Enzastaurin,0.078125,20.0,PKCB,"Other, kinases",6.078871
+HeLa,Enzastaurin,0.078125,20.0,PKCB,"Other, kinases",3.730751
+Ca-Ski,GSK429286A,0.078125,20.0,"ROCK1, ROCK2",Cytoskeleton,4.091885
+SiHa,GSK429286A,0.078125,20.0,"ROCK1, ROCK2",Cytoskeleton,6.07829
+HeLa,GSK429286A,0.078125,20.0,"ROCK1, ROCK2",Cytoskeleton,4.309742
+Ca-Ski,FMK,0.078125,20.0,RSK,"Other, kinases",4.57015
+SiHa,FMK,0.078125,20.0,RSK,"Other, kinases",6.078871
+HeLa,FMK,0.078125,20.0,RSK,"Other, kinases",5.05122
+Ca-Ski,QL-XII-47,0.04,10.24,"BTK, BMX","Other, kinases",-0.890974
+SiHa,QL-XII-47,0.04,10.24,"BTK, BMX","Other, kinases",3.16376
+HeLa,QL-XII-47,0.04,10.24,"BTK, BMX","Other, kinases",2.018481
+Ca-Ski,IC-87114,0.078125,20.0,PI3Kdelta,PI3K/MTOR signaling,5.121181
+SiHa,IC-87114,0.078125,20.0,PI3Kdelta,PI3K/MTOR signaling,4.323541
+HeLa,IC-87114,0.078125,20.0,PI3Kdelta,PI3K/MTOR signaling,5.210098
+Ca-Ski,Idelalisib,0.078125,20.0,PI3Kdelta,PI3K/MTOR signaling,3.204764
+SiHa,Idelalisib,0.078125,20.0,PI3Kdelta,PI3K/MTOR signaling,6.034262
+HeLa,Idelalisib,0.078125,20.0,PI3Kdelta,PI3K/MTOR signaling,5.162725
+Ca-Ski,UNC0638,0.15625,40.0,G9a and GLP methyltransferases,Chromatin histone methylation,2.204789
+SiHa,UNC0638,0.15625,40.0,G9a and GLP methyltransferases,Chromatin histone methylation,5.97723
+HeLa,UNC0638,0.15625,40.0,G9a and GLP methyltransferases,Chromatin histone methylation,4.17864
+Ca-Ski,Cabozantinib,0.02,5.12,"VEGFR, MET, RET, KIT, FLT1, FLT3, FLT4, TIE2,AXL",RTK signaling,1.966521
+SiHa,Cabozantinib,0.02,5.12,"VEGFR, MET, RET, KIT, FLT1, FLT3, FLT4, TIE2,AXL",RTK signaling,4.700169
+HeLa,Cabozantinib,0.02,5.12,"VEGFR, MET, RET, KIT, FLT1, FLT3, FLT4, TIE2,AXL",RTK signaling,3.394592
+Ca-Ski,WZ3105,0.005,10.24,"SRC, ROCK2, NTRK2, FLT3, IRAK1, others",Other,-2.215891
+SiHa,WZ3105,0.005,10.24,"SRC, ROCK2, NTRK2, FLT3, IRAK1, others",Other,1.664026
+HeLa,WZ3105,0.005,10.24,"SRC, ROCK2, NTRK2, FLT3, IRAK1, others",Other,2.093659
+Ca-Ski,XMD14-99,0.04,10.24,"ALK, CDK7, LTK, others","Other, kinases",4.027414
+SiHa,XMD14-99,0.04,10.24,"ALK, CDK7, LTK, others","Other, kinases",5.341802
+HeLa,XMD14-99,0.04,10.24,"ALK, CDK7, LTK, others","Other, kinases",4.231185
+Ca-Ski,Quizartinib,0.004,1.024,FLT3,RTK signaling,1.601817
+SiHa,Quizartinib,0.004,1.024,FLT3,RTK signaling,3.106855
+HeLa,Quizartinib,0.004,1.024,FLT3,RTK signaling,1.846639
+Ca-Ski,CP724714,0.04,10.24,ERBB2,EGFR signaling,3.242737
+SiHa,CP724714,0.04,10.24,ERBB2,EGFR signaling,5.362496
+HeLa,CP724714,0.04,10.24,ERBB2,EGFR signaling,3.978991
+Ca-Ski,JW-7-24-1,0.04,10.24,LCK,"Other, kinases",-1.088998
+SiHa,JW-7-24-1,0.04,10.24,LCK,"Other, kinases",5.304493
+HeLa,JW-7-24-1,0.04,10.24,LCK,"Other, kinases",2.153347
+Ca-Ski,NPK76-II-72-1,0.04,10.24,PLK3,Cell cycle,1.39493
+SiHa,NPK76-II-72-1,0.04,10.24,PLK3,Cell cycle,4.998861
+HeLa,NPK76-II-72-1,0.04,10.24,PLK3,Cell cycle,2.766939
+Ca-Ski,STF-62247,0.04,10.24,Autophagy inducer,Other,4.032315
+SiHa,STF-62247,0.04,10.24,Autophagy inducer,Other,5.357311
+HeLa,STF-62247,0.04,10.24,Autophagy inducer,Other,4.444346
+Ca-Ski,NG-25,0.04,10.24,"TAK1, M4K2","Other, kinases",1.407044
+SiHa,NG-25,0.04,10.24,"TAK1, M4K2","Other, kinases",5.40469
+HeLa,NG-25,0.04,10.24,"TAK1, M4K2","Other, kinases",4.115849
+Ca-Ski,TL-1-85,0.04,10.24,"TAK1, MAP4K2","Other, kinases",2.098327
+SiHa,TL-1-85,0.04,10.24,"TAK1, MAP4K2","Other, kinases",5.262988
+HeLa,TL-1-85,0.04,10.24,"TAK1, MAP4K2","Other, kinases",4.38849
+Ca-Ski,VX-11e,0.02,5.12,ERK2,ERK MAPK signaling,3.396101
+SiHa,VX-11e,0.02,5.12,ERK2,ERK MAPK signaling,4.647658
+HeLa,VX-11e,0.02,5.12,ERK2,ERK MAPK signaling,3.660675
+Ca-Ski,FR-180204,0.078125,20.0,"ERK1, ERK2",ERK MAPK signaling,4.77543
+SiHa,FR-180204,0.078125,20.0,"ERK1, ERK2",ERK MAPK signaling,6.078871
+HeLa,FR-180204,0.078125,20.0,"ERK1, ERK2",ERK MAPK signaling,5.377871
+Ca-Ski,ACY-1215,0.078125,20.0,HDAC6,Chromatin histone acetylation,1.21644
+SiHa,ACY-1215,0.078125,20.0,HDAC6,Chromatin histone acetylation,2.82342
+HeLa,ACY-1215,0.078125,20.0,HDAC6,Chromatin histone acetylation,2.887778
+Ca-Ski,Tubastatin A,0.078125,20.0,"HDAC1, HDAC6, HDAC8",Chromatin histone acetylation,3.868158
+SiHa,Tubastatin A,0.078125,20.0,"HDAC1, HDAC6, HDAC8",Chromatin histone acetylation,5.940544
+HeLa,Tubastatin A,0.078125,20.0,"HDAC1, HDAC6, HDAC8",Chromatin histone acetylation,5.093741
+Ca-Ski,Zibotentan,0.078125,20.0,Endothelin-1 receptor (EDNRA),Other,5.204398
+SiHa,Zibotentan,0.078125,20.0,Endothelin-1 receptor (EDNRA),Other,6.078871
+HeLa,Zibotentan,0.078125,20.0,Endothelin-1 receptor (EDNRA),Other,5.481799
+Ca-Ski,Sepantronium bromide,0.02,5.12,BIRC5,Apoptosis regulation,-5.8868
+SiHa,Sepantronium bromide,0.02,5.12,BIRC5,Apoptosis regulation,1.36669
+HeLa,Sepantronium bromide,0.02,5.12,BIRC5,Apoptosis regulation,-2.681232
+Ca-Ski,NSC-207895,0.078125,20.0,MDM4,p53 pathway,2.852627
+SiHa,NSC-207895,0.078125,20.0,MDM4,p53 pathway,5.959275
+HeLa,NSC-207895,0.078125,20.0,MDM4,p53 pathway,5.187203
+Ca-Ski,VNLG/124,0.02,5.12,"HDAC,RAR",Chromatin histone acetylation,4.207616
+SiHa,VNLG/124,0.02,5.12,"HDAC,RAR",Chromatin histone acetylation,4.407565
+HeLa,VNLG/124,0.02,5.12,"HDAC,RAR",Chromatin histone acetylation,4.032779
+Ca-Ski,AR-42,0.02,5.12,HDAC1,Chromatin histone acetylation,-0.893727
+SiHa,AR-42,0.02,5.12,HDAC1,Chromatin histone acetylation,3.60366
+HeLa,AR-42,0.02,5.12,HDAC1,Chromatin histone acetylation,0.771543
+Ca-Ski,CUDC-101,0.02,5.12,"HDAC1-10, EGFR, ERBB2",Other,-1.835207
+SiHa,CUDC-101,0.02,5.12,"HDAC1-10, EGFR, ERBB2",Other,3.876093
+HeLa,CUDC-101,0.02,5.12,"HDAC1-10, EGFR, ERBB2",Other,0.886479
+Ca-Ski,Belinostat,0.078125,20.0,HDAC1,Chromatin histone acetylation,-0.902153
+SiHa,Belinostat,0.078125,20.0,HDAC1,Chromatin histone acetylation,4.35132
+HeLa,Belinostat,0.078125,20.0,HDAC1,Chromatin histone acetylation,1.1796
+Ca-Ski,I-BET-762,0.078125,20.0,"BRD2, BRD3, BRD4",Chromatin other,2.129448
+SiHa,I-BET-762,0.078125,20.0,"BRD2, BRD3, BRD4",Chromatin other,6.078299
+HeLa,I-BET-762,0.078125,20.0,"BRD2, BRD3, BRD4",Chromatin other,5.250383
+Ca-Ski,CAY10603,0.078125,20.0,"HDAC1, HDAC6",Chromatin histone acetylation,-0.2395
+SiHa,CAY10603,0.078125,20.0,"HDAC1, HDAC6",Chromatin histone acetylation,6.07738
+HeLa,CAY10603,0.078125,20.0,"HDAC1, HDAC6",Chromatin histone acetylation,2.218747
+Ca-Ski,Linifanib,0.004,1.024,"VEGFR1, VEGFR2, VEGFR3, CSF1R, FLT3, KIT",RTK signaling,0.80753
+SiHa,Linifanib,0.004,1.024,"VEGFR1, VEGFR2, VEGFR3, CSF1R, FLT3, KIT",RTK signaling,2.9483
+HeLa,Linifanib,0.004,1.024,"VEGFR1, VEGFR2, VEGFR3, CSF1R, FLT3, KIT",RTK signaling,1.797947
+Ca-Ski,BIX02189,0.078125,20.0,"MEK5, ERK5",ERK MAPK signaling,3.550674
+SiHa,BIX02189,0.078125,20.0,"MEK5, ERK5",ERK MAPK signaling,6.070194
+HeLa,BIX02189,0.078125,20.0,"MEK5, ERK5",ERK MAPK signaling,5.4237
+Ca-Ski,Alectinib,0.02,5.12,ALK,RTK signaling,3.603076
+SiHa,Alectinib,0.02,5.12,ALK,RTK signaling,4.677253
+HeLa,Alectinib,0.02,5.12,ALK,RTK signaling,3.744511
+Ca-Ski,Pelitinib,0.009766,20.0,EGFR,EGFR signaling,-0.295945
+SiHa,Pelitinib,0.009766,20.0,EGFR,EGFR signaling,4.552161
+HeLa,Pelitinib,0.009766,20.0,EGFR,EGFR signaling,2.719588
+Ca-Ski,Omipalisib,0.0005,1.024,"PI3K (class 1), MTORC1, MTORC2",PI3K/MTOR signaling,-5.459122
+SiHa,Omipalisib,0.0005,1.024,"PI3K (class 1), MTORC1, MTORC2",PI3K/MTOR signaling,0.403956
+HeLa,Omipalisib,0.0005,1.024,"PI3K (class 1), MTORC1, MTORC2",PI3K/MTOR signaling,-1.675124
+Ca-Ski,JNJ38877605,0.078125,20.0,MET,RTK signaling,3.177445
+SiHa,JNJ38877605,0.078125,20.0,MET,RTK signaling,5.289701
+HeLa,JNJ38877605,0.078125,20.0,MET,RTK signaling,4.910167
+Ca-Ski,SU11274,0.04,10.24,MET,RTK signaling,1.243563
+SiHa,SU11274,0.04,10.24,MET,RTK signaling,4.216828
+HeLa,SU11274,0.04,10.24,MET,RTK signaling,2.850011
+Ca-Ski,KIN001-236,0.04,10.24,"HDAC6, HDAC10",Chromatin histone acetylation,3.981556
+SiHa,KIN001-236,0.04,10.24,"HDAC6, HDAC10",Chromatin histone acetylation,5.24869
+HeLa,KIN001-236,0.04,10.24,"HDAC6, HDAC10",Chromatin histone acetylation,4.635294
+Ca-Ski,KIN001-244,0.078125,20.0,PDK1,"Other, kinases",1.302969
+SiHa,KIN001-244,0.078125,20.0,PDK1,"Other, kinases",6.060302
+HeLa,KIN001-244,0.078125,20.0,PDK1,"Other, kinases",3.16128
+Ca-Ski,WHI-P97,0.04,10.24,JAK3,"Other, kinases",3.778764
+SiHa,WHI-P97,0.04,10.24,JAK3,"Other, kinases",5.198252
+HeLa,WHI-P97,0.04,10.24,JAK3,"Other, kinases",4.480752
+Ca-Ski,KIN001-042,0.04,10.24,GSK3B,WNT signaling,3.816139
+SiHa,KIN001-042,0.04,10.24,GSK3B,WNT signaling,4.941354
+HeLa,KIN001-042,0.04,10.24,GSK3B,WNT signaling,3.768608
+Ca-Ski,KIN001-260,0.078125,20.0,CDC7,DNA replication,5.277437
+SiHa,KIN001-260,0.078125,20.0,CDC7,DNA replication,5.832372
+HeLa,KIN001-260,0.078125,20.0,CDC7,DNA replication,5.334595
+Ca-Ski,KIN001-266,0.078125,20.0,CDC7,DNA replication,2.391403
+SiHa,KIN001-266,0.078125,20.0,CDC7,DNA replication,5.755232
+HeLa,KIN001-266,0.078125,20.0,CDC7,DNA replication,5.121353
+Ca-Ski,Masitinib,0.078125,20.0,"KIT, PDGFRA, PDGFRB",RTK signaling,2.326527
+SiHa,Masitinib,0.078125,20.0,"KIT, PDGFRA, PDGFRB",RTK signaling,5.764956
+HeLa,Masitinib,0.078125,20.0,"KIT, PDGFRA, PDGFRB",RTK signaling,4.263383
+Ca-Ski,Amuvatinib,0.078125,20.0,"KIT, PDGFRA, FLT3",RTK signaling,2.791338
+SiHa,Amuvatinib,0.078125,20.0,"KIT, PDGFRA, FLT3",RTK signaling,3.585003
+HeLa,Amuvatinib,0.078125,20.0,"KIT, PDGFRA, FLT3",RTK signaling,1.549793
+Ca-Ski,MPS-1-IN-1,0.078125,20.0,MPS1,Mitosis,3.030706
+SiHa,MPS-1-IN-1,0.078125,20.0,MPS1,Mitosis,6.03839
+HeLa,MPS-1-IN-1,0.078125,20.0,MPS1,Mitosis,4.308076
+Ca-Ski,NVP-BHG712,0.04,10.24,"EPHB4, RAF, SRC, ABL","Other, kinases",2.279302
+SiHa,NVP-BHG712,0.04,10.24,"EPHB4, RAF, SRC, ABL","Other, kinases",5.409199
+HeLa,NVP-BHG712,0.04,10.24,"EPHB4, RAF, SRC, ABL","Other, kinases",4.391828
+Ca-Ski,OSI-930,0.04,10.24,"KIT, VEGFR2",RTK signaling,2.779875
+SiHa,OSI-930,0.04,10.24,"KIT, VEGFR2",RTK signaling,4.897378
+HeLa,OSI-930,0.04,10.24,"KIT, VEGFR2",RTK signaling,3.634262
+Ca-Ski,OSI-027,0.078125,20.0,"MTORC1, MTORC2",PI3K/MTOR signaling,-1.986795
+SiHa,OSI-027,0.078125,20.0,"MTORC1, MTORC2",PI3K/MTOR signaling,4.161722
+HeLa,OSI-027,0.078125,20.0,"MTORC1, MTORC2",PI3K/MTOR signaling,3.463781
+Ca-Ski,CX-5461,0.04,10.24,RNA Polymerase 1,Other,1.319599
+SiHa,CX-5461,0.04,10.24,RNA Polymerase 1,Other,5.40944
+HeLa,CX-5461,0.04,10.24,RNA Polymerase 1,Other,4.124322
+Ca-Ski,PHA-793887,0.04,10.24,"CDK2, CDK7, CDK5",Cell cycle,-0.363266
+SiHa,PHA-793887,0.04,10.24,"CDK2, CDK7, CDK5",Cell cycle,5.211391
+HeLa,PHA-793887,0.04,10.24,"CDK2, CDK7, CDK5",Cell cycle,3.97667
+Ca-Ski,PI-103,0.04,10.24,"PI3Kalpha, DAPK3, CLK4, PIM3, HIPK2","Other, kinases",-3.200252
+SiHa,PI-103,0.04,10.24,"PI3Kalpha, DAPK3, CLK4, PIM3, HIPK2","Other, kinases",5.409053
+HeLa,PI-103,0.04,10.24,"PI3Kalpha, DAPK3, CLK4, PIM3, HIPK2","Other, kinases",2.720924
+Ca-Ski,PIK-93,0.078125,20.0,PK3CG,PI3K/MTOR signaling,0.775774
+SiHa,PIK-93,0.078125,20.0,PK3CG,PI3K/MTOR signaling,6.077996
+HeLa,PIK-93,0.078125,20.0,PK3CG,PI3K/MTOR signaling,3.839629
+Ca-Ski,SB52334,0.078125,20.0,ALK5,RTK signaling,4.640945
+SiHa,SB52334,0.078125,20.0,ALK5,RTK signaling,6.078871
+HeLa,SB52334,0.078125,20.0,ALK5,RTK signaling,4.58738
+Ca-Ski,TPCA-1,0.078125,20.0,IKK2,"Other, kinases",1.181984
+SiHa,TPCA-1,0.078125,20.0,IKK2,"Other, kinases",6.078419
+HeLa,TPCA-1,0.078125,20.0,IKK2,"Other, kinases",3.718735
+Ca-Ski,Fedratinib,0.04,10.24,JAK2,"Other, kinases",0.616626
+SiHa,Fedratinib,0.04,10.24,JAK2,"Other, kinases",5.409086
+HeLa,Fedratinib,0.04,10.24,JAK2,"Other, kinases",2.930418
+Ca-Ski,Foretinib,0.02,5.12,"MET, KDR, TIE2, VEGFR3/FLT4, RON, PDGFR, FGFR1, EGFR",RTK signaling,-1.045706
+SiHa,Foretinib,0.02,5.12,"MET, KDR, TIE2, VEGFR3/FLT4, RON, PDGFR, FGFR1, EGFR",RTK signaling,4.019137
+HeLa,Foretinib,0.02,5.12,"MET, KDR, TIE2, VEGFR3/FLT4, RON, PDGFR, FGFR1, EGFR",RTK signaling,-0.117565
+Ca-Ski,Y-39983,0.078125,20.0,ROCK,Cytoskeleton,3.03906
+SiHa,Y-39983,0.078125,20.0,ROCK,Cytoskeleton,6.078617
+HeLa,Y-39983,0.078125,20.0,ROCK,Cytoskeleton,4.368356
+Ca-Ski,YM201636,0.02,5.12,PIKFYVE,PI3K/MTOR signaling,0.718387
+SiHa,YM201636,0.02,5.12,PIKFYVE,PI3K/MTOR signaling,4.062901
+HeLa,YM201636,0.02,5.12,PIKFYVE,PI3K/MTOR signaling,3.425154
+Ca-Ski,Tivozanib,0.0005,0.128,"VEGFR1, VEGFR2, VEGFR3, PDGFR, KIT",RTK signaling,0.080358
+SiHa,Tivozanib,0.0005,0.128,"VEGFR1, VEGFR2, VEGFR3, PDGFR, KIT",RTK signaling,1.026879
+HeLa,Tivozanib,0.0005,0.128,"VEGFR1, VEGFR2, VEGFR3, PDGFR, KIT",RTK signaling,0.175366
+Ca-Ski,WYE-125132,0.04,10.24,mTOR,PI3K/MTOR signaling,-3.390754
+SiHa,WYE-125132,0.04,10.24,mTOR,PI3K/MTOR signaling,0.832236
+HeLa,WYE-125132,0.04,10.24,mTOR,PI3K/MTOR signaling,2.661764
+Ca-Ski,GSK690693,0.04,10.24,"AKT1, AKT2, AKT3",PI3K/MTOR signaling,0.094078
+SiHa,GSK690693,0.04,10.24,"AKT1, AKT2, AKT3",PI3K/MTOR signaling,5.40944
+HeLa,GSK690693,0.04,10.24,"AKT1, AKT2, AKT3",PI3K/MTOR signaling,4.409314
+Ca-Ski,SNX-2112,0.01,2.56,HSP90,Protein stability and degradation,-2.052339
+SiHa,SNX-2112,0.01,2.56,HSP90,Protein stability and degradation,3.814556
+HeLa,SNX-2112,0.01,2.56,HSP90,Protein stability and degradation,1.547879
+Ca-Ski,QL-XI-92,0.04,10.24,DDR1,Cytoskeleton,2.701237
+SiHa,QL-XI-92,0.04,10.24,DDR1,Cytoskeleton,5.40944
+HeLa,QL-XI-92,0.04,10.24,DDR1,Cytoskeleton,4.52362
+Ca-Ski,XMD13-2,0.04,10.24,MRCKB,Cytoskeleton,1.158558
+SiHa,XMD13-2,0.04,10.24,MRCKB,Cytoskeleton,5.40944
+HeLa,XMD13-2,0.04,10.24,MRCKB,Cytoskeleton,2.998366
+Ca-Ski,QL-X-138,0.04,10.24,BTK,"Other, kinases",-0.842183
+SiHa,QL-X-138,0.04,10.24,BTK,"Other, kinases",3.654111
+HeLa,QL-X-138,0.04,10.24,BTK,"Other, kinases",3.200048
+Ca-Ski,XMD15-27,0.04,10.24,CAMK2,"Other, kinases",4.315525
+SiHa,XMD15-27,0.04,10.24,CAMK2,"Other, kinases",5.400967
+HeLa,XMD15-27,0.04,10.24,CAMK2,"Other, kinases",4.557393
+Ca-Ski,T0901317,0.04,10.24,"LXR, FXR",Other,4.284088
+SiHa,T0901317,0.04,10.24,"LXR, FXR",Other,5.394737
+HeLa,T0901317,0.04,10.24,"LXR, FXR",Other,4.356703
+Ca-Ski,Selisistat,0.078125,20.0,SIRT1,Chromatin histone acetylation,5.509884
+SiHa,Selisistat,0.078125,20.0,SIRT1,Chromatin histone acetylation,5.893599
+HeLa,Selisistat,0.078125,20.0,SIRT1,Chromatin histone acetylation,3.531776
+Ca-Ski,Tenovin-6,0.078125,20.0,SIRT,Chromatin histone acetylation,0.568788
+SiHa,Tenovin-6,0.078125,20.0,SIRT,Chromatin histone acetylation,2.704085
+HeLa,Tenovin-6,0.078125,20.0,SIRT,Chromatin histone acetylation,2.668939
+Ca-Ski,THZ-2-49,0.078125,20.0,CDK9,Cell cycle,3.53659
+SiHa,THZ-2-49,0.078125,20.0,CDK9,Cell cycle,4.050042
+HeLa,THZ-2-49,0.078125,20.0,CDK9,Cell cycle,3.52646
+Ca-Ski,KIN001-270,0.078125,20.0,CDK9,Other,4.709717
+SiHa,KIN001-270,0.078125,20.0,CDK9,Other,6.038503
+HeLa,KIN001-270,0.078125,20.0,CDK9,Other,4.700429
+Ca-Ski,THZ-2-102-1,0.009766,20.0,CDK7,Cell cycle,-3.268021
+SiHa,THZ-2-102-1,0.009766,20.0,CDK7,Cell cycle,1.497336
+HeLa,THZ-2-102-1,0.009766,20.0,CDK7,Cell cycle,-1.738854
+Ca-Ski,AT7867,0.078125,20.0,AKT,PI3K/MTOR signaling,0.20592
+SiHa,AT7867,0.078125,20.0,AKT,PI3K/MTOR signaling,4.572955
+HeLa,AT7867,0.078125,20.0,AKT,PI3K/MTOR signaling,4.309038
+Ca-Ski,CI-1033,0.078125,20.0,"EGFR, ERBB2, ERBB4",RTK signaling,0.40743
+SiHa,CI-1033,0.078125,20.0,"EGFR, ERBB2, ERBB4",RTK signaling,1.910537
+HeLa,CI-1033,0.078125,20.0,"EGFR, ERBB2, ERBB4",RTK signaling,2.840811
+Ca-Ski,PF-00299804,0.078125,20.0,"EGFR, ERBB2, ERBB4",RTK signaling,-1.007105
+SiHa,PF-00299804,0.078125,20.0,"EGFR, ERBB2, ERBB4",RTK signaling,3.253508
+HeLa,PF-00299804,0.078125,20.0,"EGFR, ERBB2, ERBB4",RTK signaling,2.83154
+Ca-Ski,TWS119,0.078125,20.0,GSK3,WNT signaling,0.306136
+SiHa,TWS119,0.078125,20.0,GSK3,WNT signaling,3.71553
+HeLa,TWS119,0.078125,20.0,GSK3,WNT signaling,0.976099
+Ca-Ski,Torin 2,0.078125,20.0,mTOR,PI3K/MTOR signaling,-3.688258
+SiHa,Torin 2,0.078125,20.0,mTOR,PI3K/MTOR signaling,0.335323
+HeLa,Torin 2,0.078125,20.0,mTOR,PI3K/MTOR signaling,-1.066183
+Ca-Ski,Pilaralisib,0.078125,20.0,PI3K,PI3K/MTOR signaling,0.623608
+SiHa,Pilaralisib,0.078125,20.0,PI3K,PI3K/MTOR signaling,3.580108
+HeLa,Pilaralisib,0.078125,20.0,PI3K,PI3K/MTOR signaling,2.933155
+Ca-Ski,GSK1059615,0.078125,20.0,PI3K,PI3K/MTOR signaling,-3.516871
+SiHa,GSK1059615,0.078125,20.0,PI3K,PI3K/MTOR signaling,-0.766432
+HeLa,GSK1059615,0.078125,20.0,PI3K,PI3K/MTOR signaling,-2.291987
+Ca-Ski,Voxtalisib,0.078125,20.0,"PI3K (class 1), DNAPK, MTOR",PI3K/MTOR signaling,2.407633
+SiHa,Voxtalisib,0.078125,20.0,"PI3K (class 1), DNAPK, MTOR",PI3K/MTOR signaling,4.397988
+HeLa,Voxtalisib,0.078125,20.0,"PI3K (class 1), DNAPK, MTOR",PI3K/MTOR signaling,2.966785
+Ca-Ski,"Brivanib, BMS-540215",0.078125,20.0,"VEGFR, PDGFR",RTK signaling,3.099308
+SiHa,"Brivanib, BMS-540215",0.078125,20.0,"VEGFR, PDGFR",RTK signaling,4.599784
+HeLa,"Brivanib, BMS-540215",0.078125,20.0,"VEGFR, PDGFR",RTK signaling,4.936342
+Ca-Ski,BIBF-1120,0.078125,20.0,"VEGFR, PDGFR, FGFR",RTK signaling,-0.18275
+SiHa,BIBF-1120,0.078125,20.0,"VEGFR, PDGFR, FGFR",RTK signaling,4.024372
+HeLa,BIBF-1120,0.078125,20.0,"VEGFR, PDGFR, FGFR",RTK signaling,5.212871
+Ca-Ski,AST-1306,0.078125,20.0,"EGFR, ERBB4",RTK signaling,-1.782969
+HeLa,AST-1306,0.078125,20.0,"EGFR, ERBB4",RTK signaling,2.822604
+Ca-Ski,Apitolisib,0.078125,20.0,"mTOR, PI3K",PI3K/MTOR signaling,-1.857336
+SiHa,Apitolisib,0.078125,20.0,"mTOR, PI3K",PI3K/MTOR signaling,0.480681
+HeLa,Apitolisib,0.078125,20.0,"mTOR, PI3K",PI3K/MTOR signaling,1.908651
+Ca-Ski,LIMK1 inhibitor BMS4,0.078125,20.0,LIMK1,Cytoskeleton,4.32616
+SiHa,LIMK1 inhibitor BMS4,0.078125,20.0,LIMK1,Cytoskeleton,6.009517
+HeLa,LIMK1 inhibitor BMS4,0.078125,20.0,LIMK1,Cytoskeleton,5.212117
+Ca-Ski,kb NB 142-70,0.078125,20.0,PKD,"Other, kinases",1.23031
+SiHa,kb NB 142-70,0.078125,20.0,PKD,"Other, kinases",2.852091
+HeLa,kb NB 142-70,0.078125,20.0,PKD,"Other, kinases",1.901339
+Ca-Ski,Sphingosine Kinase 1 Inhibitor II,0.01,2.56,Sphingosine Kinase,"Other, kinases",3.225529
+SiHa,Sphingosine Kinase 1 Inhibitor II,0.01,2.56,Sphingosine Kinase,"Other, kinases",3.499112
+HeLa,Sphingosine Kinase 1 Inhibitor II,0.01,2.56,Sphingosine Kinase,"Other, kinases",2.993085
+Ca-Ski,"eEF2K Inhibitor, A-484954",0.078125,20.0,eEF2K,"Other, kinases",5.078851
+SiHa,"eEF2K Inhibitor, A-484954",0.078125,20.0,eEF2K,"Other, kinases",6.078871
+HeLa,"eEF2K Inhibitor, A-484954",0.078125,20.0,eEF2K,"Other, kinases",4.85527
+Ca-Ski,"MetAP2 Inhibitor, A832234",0.01,2.56,MetAP2,Other,1.778855
+SiHa,"MetAP2 Inhibitor, A832234",0.01,2.56,MetAP2,Other,2.314255
+HeLa,"MetAP2 Inhibitor, A832234",0.01,2.56,MetAP2,Other,2.0647
+Ca-Ski,Venotoclax,0.001,0.256,BCL-2 selective,Apoptosis regulation,1.327528
+SiHa,Venotoclax,0.001,0.256,BCL-2 selective,Apoptosis regulation,1.68344
+HeLa,Venotoclax,0.001,0.256,BCL-2 selective,Apoptosis regulation,0.720994
+Ca-Ski,CPI-613,1.0,256.0,"Metabo, Mitochondria",Other,6.012491
+SiHa,CPI-613,1.0,256.0,"Metabo, Mitochondria",Other,5.556035
+HeLa,CPI-613,1.0,256.0,"Metabo, Mitochondria",Other,5.375267
+Ca-Ski,CAY10566,0.01,2.56,Stearoyl-CoA desaturase,Other,3.387647
+SiHa,CAY10566,0.01,2.56,Stearoyl-CoA desaturase,Other,3.794941
+HeLa,CAY10566,0.01,2.56,Stearoyl-CoA desaturase,Other,3.171099
+Ca-Ski,Ara-G,0.078125,20.0,Anti-metabolite,Other,5.59528
+SiHa,Ara-G,0.078125,20.0,Anti-metabolite,Other,6.015994
+HeLa,Ara-G,0.078125,20.0,Anti-metabolite,Other,5.220638
+Ca-Ski,Pemetrexed,0.01,10.24,TYMS,DNA replication,1.324887
+SiHa,Pemetrexed,0.01,10.24,TYMS,DNA replication,4.486737
+HeLa,Pemetrexed,0.01,10.24,TYMS,DNA replication,3.389896
+Ca-Ski,Alisertib,0.01,2.56,AURKA,Mitosis,0.258509
+SiHa,Alisertib,0.01,2.56,AURKA,Mitosis,2.780619
+HeLa,Alisertib,0.01,2.56,AURKA,Mitosis,2.184582
+Ca-Ski,Flavopiridol,0.01,2.56,CDK,Cell cycle,-1.70257
+SiHa,Flavopiridol,0.01,2.56,CDK,Cell cycle,-0.830364
+HeLa,Flavopiridol,0.01,2.56,CDK,Cell cycle,-1.092925
+Ca-Ski,C-75,0.078125,20.0,FAS,Apoptosis regulation,5.682053
+SiHa,C-75,0.078125,20.0,FAS,Apoptosis regulation,3.476265
+HeLa,C-75,0.078125,20.0,FAS,Apoptosis regulation,5.218789
+Ca-Ski,"CAP-232, TT-232, TLN-232",0.078125,20.0,Glycolysis,Metabolism,3.109741
+SiHa,"CAP-232, TT-232, TLN-232",0.078125,20.0,Glycolysis,Metabolism,3.548425
+HeLa,"CAP-232, TT-232, TLN-232",0.078125,20.0,Glycolysis,Metabolism,5.176714
+Ca-Ski,Trichostatin A,0.004,1.024,HDAC,Chromatin histone acetylation,-2.496984
+SiHa,Trichostatin A,0.004,1.024,HDAC,Chromatin histone acetylation,-0.010934
+HeLa,Trichostatin A,0.004,1.024,HDAC,Chromatin histone acetylation,-0.557881
+Ca-Ski,Panobinostat,0.004,1.024,HDAC,Chromatin histone acetylation,-3.477513
+SiHa,Panobinostat,0.004,1.024,HDAC,Chromatin histone acetylation,-1.165744
+HeLa,Panobinostat,0.004,1.024,HDAC,Chromatin histone acetylation,-1.059556
+Ca-Ski,LCL161,0.01,20.0,"XIAP, cIAP1, cIAP2",Apoptosis regulation,3.649778
+SiHa,LCL161,0.01,20.0,"XIAP, cIAP1, cIAP2",Apoptosis regulation,4.51906
+HeLa,LCL161,0.01,20.0,"XIAP, cIAP1, cIAP2",Apoptosis regulation,3.737516
+Ca-Ski,IMD-0354,0.078125,20.0,IKKb,"Other, kinases",-0.720141
+SiHa,IMD-0354,0.078125,20.0,IKKb,"Other, kinases",1.344288
+HeLa,IMD-0354,0.078125,20.0,IKKb,"Other, kinases",-1.088365
+Ca-Ski,MIM1,0.15625,40.0,MCL-1,Apoptosis regulation,3.984439
+SiHa,MIM1,0.15625,40.0,MCL-1,Apoptosis regulation,5.541569
+HeLa,MIM1,0.15625,40.0,MCL-1,Apoptosis regulation,5.904007
+Ca-Ski,ETP-45835,0.078125,20.0,"MNK1, MNK2","Other, kinases",5.671535
+SiHa,ETP-45835,0.078125,20.0,"MNK1, MNK2","Other, kinases",6.040512
+HeLa,ETP-45835,0.078125,20.0,"MNK1, MNK2","Other, kinases",5.226824
+Ca-Ski,CD532,0.02,5.12,AURKA,Mitosis,-1.292141
+SiHa,CD532,0.02,5.12,AURKA,Mitosis,-0.790907
+HeLa,CD532,0.02,5.12,AURKA,Mitosis,-0.623987
+Ca-Ski,NSC319726,0.001,1.024,P53 Mut specific,p53 pathway,-2.170689
+SiHa,NSC319726,0.001,1.024,P53 Mut specific,p53 pathway,-0.194118
+HeLa,NSC319726,0.001,1.024,P53 Mut specific,p53 pathway,-0.491202
+Ca-Ski,ARRY-520,0.001,0.256,KIF11,Mitosis,-4.30819
+SiHa,ARRY-520,0.001,0.256,KIF11,Mitosis,0.288614
+HeLa,ARRY-520,0.001,0.256,KIF11,Mitosis,-3.86404
+Ca-Ski,SB505124,0.078125,20.0,"TGFBR1, ACVR1B, ACVR1C",RTK signaling,3.883436
+SiHa,SB505124,0.078125,20.0,"TGFBR1, ACVR1B, ACVR1C",RTK signaling,6.057238
+HeLa,SB505124,0.078125,20.0,"TGFBR1, ACVR1B, ACVR1C",RTK signaling,4.535139
+Ca-Ski,A-83-01,0.078125,20.0,TGFB,Other,4.114932
+SiHa,A-83-01,0.078125,20.0,TGFB,Other,6.024258
+HeLa,A-83-01,0.078125,20.0,TGFB,Other,4.24299
+Ca-Ski,LDN-193189,0.04,10.24,BMP,Other,1.074525
+SiHa,LDN-193189,0.04,10.24,BMP,Other,1.630543
+HeLa,LDN-193189,0.04,10.24,BMP,Other,2.119335
+Ca-Ski,FTY-720,0.078125,20.0,S1P,Other,1.988429
+SiHa,FTY-720,0.078125,20.0,S1P,Other,3.075528
+HeLa,FTY-720,0.078125,20.0,S1P,Other,3.15928
+Ca-Ski,BAM7,0.078125,20.0,Bax activator,Other,4.965408
+SiHa,BAM7,0.078125,20.0,Bax activator,Other,5.992773
+HeLa,BAM7,0.078125,20.0,Bax activator,Other,5.181388
+Ca-Ski,AGI-6780,0.002,0.512,IDH2(R140Q),Metabolism,0.805912
+SiHa,AGI-6780,0.002,0.512,IDH2(R140Q),Metabolism,1.353443
+HeLa,AGI-6780,0.002,0.512,IDH2(R140Q),Metabolism,0.646645
+Ca-Ski,Kobe2602,0.078125,20.0,RAS effector,RTK signaling,4.236752
+SiHa,Kobe2602,0.078125,20.0,RAS effector,RTK signaling,5.948793
+HeLa,Kobe2602,0.078125,20.0,RAS effector,RTK signaling,4.164315
+Ca-Ski,LGK974,0.01,2.56,PORCN,WNT signaling,2.124357
+SiHa,LGK974,0.01,2.56,PORCN,WNT signaling,2.424664
+HeLa,LGK974,0.01,2.56,PORCN,WNT signaling,1.855145
+Ca-Ski,Wnt-C59,0.01,2.56,PORCN,WNT signaling,1.539135
+SiHa,Wnt-C59,0.01,2.56,PORCN,WNT signaling,2.294228
+HeLa,Wnt-C59,0.01,2.56,PORCN,WNT signaling,2.172581
+Ca-Ski,RU-SKI 43,0.078125,20.0,Shh,Other,4.635144
+SiHa,RU-SKI 43,0.078125,20.0,Shh,Other,5.889037
+HeLa,RU-SKI 43,0.078125,20.0,Shh,Other,4.728387
+Ca-Ski,AICA Ribonucleotide,7.8125,2000.0,AMPK agonist,Metabolism,7.091595
+SiHa,AICA Ribonucleotide,7.8125,2000.0,AMPK agonist,Metabolism,9.736216
+HeLa,AICA Ribonucleotide,7.8125,2000.0,AMPK agonist,Metabolism,8.712747
+Ca-Ski,Vinblastine,0.000391,0.1,Microtubule destabiliser,Mitosis,-5.364986
+SiHa,Vinblastine,0.000391,0.1,Microtubule destabiliser,Mitosis,-2.552163
+HeLa,Vinblastine,0.000391,0.1,Microtubule destabiliser,Mitosis,-4.897431
+Ca-Ski,Cisplatin,0.039063,10.0,DNA crosslinker,DNA replication,1.565054
+SiHa,Cisplatin,0.039063,10.0,DNA crosslinker,DNA replication,3.127838
+HeLa,Cisplatin,0.039063,10.0,DNA crosslinker,DNA replication,1.926534
+Ca-Ski,Cytarabine,0.007813,2.0,Antimetabolite,Other,-0.208125
+SiHa,Cytarabine,0.007813,2.0,Antimetabolite,Other,0.454975
+HeLa,Cytarabine,0.007813,2.0,Antimetabolite,Other,-0.42914
+Ca-Ski,Docetaxel,4.9e-05,0.0125,Microtubule stabiliser,Mitosis,-7.411724
+SiHa,Docetaxel,4.9e-05,0.0125,Microtubule stabiliser,Mitosis,-5.017803
+HeLa,Docetaxel,4.9e-05,0.0125,Microtubule stabiliser,Mitosis,-5.911218
+Ca-Ski,Methotrexate,0.000781,0.2,Antimetabolite,DNA replication,-0.546787
+SiHa,Methotrexate,0.000781,0.2,Antimetabolite,DNA replication,1.156135
+HeLa,Methotrexate,0.000781,0.2,Antimetabolite,DNA replication,0.544424
+Ca-Ski,Tretinoin,0.039063,10.0,Retinoic acid,Other,4.918179
+SiHa,Tretinoin,0.039063,10.0,Retinoic acid,Other,3.920025
+HeLa,Tretinoin,0.039063,10.0,Retinoic acid,Other,2.392031
+Ca-Ski,Gefitinib,0.001953,0.5,EGFR,EGFR signaling,0.847389
+SiHa,Gefitinib,0.001953,0.5,EGFR,EGFR signaling,2.16421
+HeLa,Gefitinib,0.001953,0.5,EGFR,EGFR signaling,1.046513
+Ca-Ski,Navitoclax,0.007813,2.0,"BCL2, BCL-XL, BCL-W",Apoptosis regulation,0.985026
+SiHa,Navitoclax,0.007813,2.0,"BCL2, BCL-XL, BCL-W",Apoptosis regulation,3.455772
+HeLa,Navitoclax,0.007813,2.0,"BCL2, BCL-XL, BCL-W",Apoptosis regulation,2.691892
+Ca-Ski,Vorinostat,0.039063,10.0,"HDAC inhibitor Class I, IIa, IIb, IV",Chromatin histone acetylation,0.819534
+SiHa,Vorinostat,0.039063,10.0,"HDAC inhibitor Class I, IIa, IIb, IV",Chromatin histone acetylation,2.851972
+HeLa,Vorinostat,0.039063,10.0,"HDAC inhibitor Class I, IIa, IIb, IV",Chromatin histone acetylation,0.261818
+Ca-Ski,Nilotinib,0.007813,2.0,ABL,ABL signaling,2.638779
+SiHa,Nilotinib,0.007813,2.0,ABL,ABL signaling,4.102264
+HeLa,Nilotinib,0.007813,2.0,ABL,ABL signaling,2.247197
+Ca-Ski,Refametinib,0.019531,5.0,"MEK1, MEK2",ERK MAPK signaling,2.257992
+SiHa,Refametinib,0.019531,5.0,"MEK1, MEK2",ERK MAPK signaling,2.82267
+HeLa,Refametinib,0.019531,5.0,"MEK1, MEK2",ERK MAPK signaling,2.82858
+Ca-Ski,CI-1040,0.039063,10.0,"MEK1, MEK2",ERK MAPK signaling,3.034361
+SiHa,CI-1040,0.039063,10.0,"MEK1, MEK2",ERK MAPK signaling,3.629631
+Ca-Ski,Temsirolimus,0.000781,0.2,MTOR,PI3K/MTOR signaling,-2.535289
+SiHa,Temsirolimus,0.000781,0.2,MTOR,PI3K/MTOR signaling,-1.406046
+HeLa,Temsirolimus,0.000781,0.2,MTOR,PI3K/MTOR signaling,-1.818523
+Ca-Ski,Olaparib,0.019531,5.0,"PARP1, PARP2",Genome integrity,3.97157
+SiHa,Olaparib,0.019531,5.0,"PARP1, PARP2",Genome integrity,5.014303
+HeLa,Olaparib,0.019531,5.0,"PARP1, PARP2",Genome integrity,3.696354
+Ca-Ski,Veliparib,0.019531,5.0,"PARP1, PARP2",Genome integrity,4.305582
+SiHa,Veliparib,0.019531,5.0,"PARP1, PARP2",Genome integrity,5.015315
+HeLa,Veliparib,0.019531,5.0,"PARP1, PARP2",Genome integrity,3.191895
+Ca-Ski,Bosutinib,0.007813,2.0,"SRC, ABL, TEC","Other, kinases",0.398814
+SiHa,Bosutinib,0.007813,2.0,"SRC, ABL, TEC","Other, kinases",4.047878
+HeLa,Bosutinib,0.007813,2.0,"SRC, ABL, TEC","Other, kinases",1.324393
+Ca-Ski,Lenalidomide,0.019531,5.0,CRBN,Protein stability and degradation,4.211457
+SiHa,Lenalidomide,0.019531,5.0,CRBN,Protein stability and degradation,5.015733
+HeLa,Lenalidomide,0.019531,5.0,CRBN,Protein stability and degradation,3.322813
+Ca-Ski,Axitinib,0.007813,2.0,"PDGFR, KIT, VEGFR",RTK signaling,1.577988
+SiHa,Axitinib,0.007813,2.0,"PDGFR, KIT, VEGFR",RTK signaling,2.457455
+HeLa,Axitinib,0.007813,2.0,"PDGFR, KIT, VEGFR",RTK signaling,0.465261
+Ca-Ski,AZD7762,0.007813,2.0,"CHEK1, CHEK2",Cell cycle,-1.447605
+SiHa,AZD7762,0.007813,2.0,"CHEK1, CHEK2",Cell cycle,1.128787
+HeLa,AZD7762,0.007813,2.0,"CHEK1, CHEK2",Cell cycle,-0.463732
+Ca-Ski,GW441756,0.007813,2.0,NTRK1,RTK signaling,1.743341
+SiHa,GW441756,0.007813,2.0,NTRK1,RTK signaling,1.821678
+HeLa,GW441756,0.007813,2.0,NTRK1,RTK signaling,1.447158
+Ca-Ski,Lestaurtinib,0.007813,2.0,"FLT3, JAK2, NTRK1, NTRK2, NTRK3","Other, kinases",-0.939528
+SiHa,Lestaurtinib,0.007813,2.0,"FLT3, JAK2, NTRK1, NTRK2, NTRK3","Other, kinases",1.009368
+HeLa,Lestaurtinib,0.007813,2.0,"FLT3, JAK2, NTRK1, NTRK2, NTRK3","Other, kinases",-0.673839
+Ca-Ski,SB216763,0.039063,10.0,"GSK3A, GSK3B",WNT signaling,4.975624
+SiHa,SB216763,0.039063,10.0,"GSK3A, GSK3B",WNT signaling,5.211106
+Ca-Ski,Tanespimycin,0.003906,1.0,HSP90,Protein stability and degradation,-1.520446
+SiHa,Tanespimycin,0.003906,1.0,HSP90,Protein stability and degradation,-2.462092
+HeLa,Tanespimycin,0.003906,1.0,HSP90,Protein stability and degradation,-1.105969
+Ca-Ski,VX-702,0.007813,2.0,p38,JNK and p38 signaling,3.364362
+SiHa,VX-702,0.007813,2.0,p38,JNK and p38 signaling,3.96273
+HeLa,VX-702,0.007813,2.0,p38,JNK and p38 signaling,2.101144
+Ca-Ski,Motesanib,0.007813,2.0,"VEGFR, RET, KIT, PDGFR",RTK signaling,2.728302
+SiHa,Motesanib,0.007813,2.0,"VEGFR, RET, KIT, PDGFR",RTK signaling,2.303277
+HeLa,Motesanib,0.007813,2.0,"VEGFR, RET, KIT, PDGFR",RTK signaling,1.847507
+Ca-Ski,KU-55933,0.039063,10.0,ATM,Genome integrity,4.414177
+SiHa,KU-55933,0.039063,10.0,ATM,Genome integrity,5.385724
+HeLa,KU-55933,0.039063,10.0,ATM,Genome integrity,4.362363
+Ca-Ski,Elesclomol,0.000781,0.2,HSP90,Protein stability and degradation,-3.248042
+SiHa,Elesclomol,0.000781,0.2,HSP90,Protein stability and degradation,-3.034049
+HeLa,Elesclomol,0.000781,0.2,HSP90,Protein stability and degradation,-3.429393
+Ca-Ski,Afatinib,0.001953,0.5,"EGFR, ERBB2",EGFR signaling,-0.012164
+SiHa,Afatinib,0.001953,0.5,"EGFR, ERBB2",EGFR signaling,2.377015
+HeLa,Afatinib,0.001953,0.5,"EGFR, ERBB2",EGFR signaling,1.537944
+Ca-Ski,Vismodegib,0.039063,10.0,SMO,Other,4.374712
+SiHa,Vismodegib,0.039063,10.0,SMO,Other,5.506206
+HeLa,Vismodegib,0.039063,10.0,SMO,Other,4.531125
+Ca-Ski,PLX-4720,0.039063,10.0,BRAF,ERK MAPK signaling,4.601713
+SiHa,PLX-4720,0.039063,10.0,BRAF,ERK MAPK signaling,5.385724
+HeLa,PLX-4720,0.039063,10.0,BRAF,ERK MAPK signaling,4.181368
+Ca-Ski,BX795,0.019531,5.0,"TBK1, PDK1 (PDPK1), IKK, AURKB, AURKC","Other, kinases",2.030171
+SiHa,BX795,0.019531,5.0,"TBK1, PDK1 (PDPK1), IKK, AURKB, AURKC","Other, kinases",3.50392
+HeLa,BX795,0.019531,5.0,"TBK1, PDK1 (PDPK1), IKK, AURKB, AURKC","Other, kinases",1.618995
+Ca-Ski,NU7441,0.007813,2.0,DNAPK,Genome integrity,2.427748
+SiHa,NU7441,0.007813,2.0,DNAPK,Genome integrity,3.393778
+HeLa,NU7441,0.007813,2.0,DNAPK,Genome integrity,2.924238
+Ca-Ski,SL0101,0.039063,10.0,"RSK, AURKB, PIM1, PIM3","Other, kinases",5.257958
+Ca-Ski,Doramapimod,0.039063,10.0,"p38, JNK2",JNK and p38 signaling,3.180957
+SiHa,Doramapimod,0.039063,10.0,"p38, JNK2",JNK and p38 signaling,3.052677
+HeLa,Doramapimod,0.039063,10.0,"p38, JNK2",JNK and p38 signaling,2.883572
+Ca-Ski,JNK Inhibitor VIII,0.039063,10.0,JNK,JNK and p38 signaling,4.769698
+SiHa,JNK Inhibitor VIII,0.039063,10.0,JNK,JNK and p38 signaling,5.173621
+HeLa,JNK Inhibitor VIII,0.039063,10.0,JNK,JNK and p38 signaling,4.166435
+Ca-Ski,Wee1 Inhibitor,0.007813,2.0,"WEE1, CHEK1",Cell cycle,1.746651
+SiHa,Wee1 Inhibitor,0.007813,2.0,"WEE1, CHEK1",Cell cycle,3.597674
+HeLa,Wee1 Inhibitor,0.007813,2.0,"WEE1, CHEK1",Cell cycle,2.849305
+Ca-Ski,Nutlin-3a (-),0.03125,8.0,MDM2,p53 pathway,4.370261
+SiHa,Nutlin-3a (-),0.03125,8.0,MDM2,p53 pathway,5.157187
+HeLa,Nutlin-3a (-),0.03125,8.0,MDM2,p53 pathway,4.310533
+Ca-Ski,Mirin,0.390625,100.0,MRE11,Genome integrity,2.955426
+SiHa,Mirin,0.390625,100.0,MRE11,Genome integrity,3.971284
+HeLa,Mirin,0.390625,100.0,MRE11,Genome integrity,3.237523
+Ca-Ski,PD173074,0.007813,2.0,"FGFR1, FGFR2, FGFR3",RTK signaling,2.90924
+SiHa,PD173074,0.007813,2.0,"FGFR1, FGFR2, FGFR3",RTK signaling,3.743023
+HeLa,PD173074,0.007813,2.0,"FGFR1, FGFR2, FGFR3",RTK signaling,1.46511
+Ca-Ski,ZM447439,0.015625,4.0,"AURKA, AURKB",Mitosis,2.014481
+SiHa,ZM447439,0.015625,4.0,"AURKA, AURKB",Mitosis,4.205624
+HeLa,ZM447439,0.015625,4.0,"AURKA, AURKB",Mitosis,2.185361
+Ca-Ski,RO-3306,0.019531,5.0,CDK1,Cell cycle,2.052211
+SiHa,RO-3306,0.019531,5.0,CDK1,Cell cycle,2.927822
+HeLa,RO-3306,0.019531,5.0,CDK1,Cell cycle,3.175536
+Ca-Ski,MK-2206,0.015625,4.0,"AKT1, AKT2",PI3K/MTOR signaling,0.727255
+SiHa,MK-2206,0.015625,4.0,"AKT1, AKT2",PI3K/MTOR signaling,1.614102
+HeLa,MK-2206,0.015625,4.0,"AKT1, AKT2",PI3K/MTOR signaling,2.244363
+Ca-Ski,Palbociclib,0.015625,4.0,"CDK4, CDK6",Cell cycle,2.693481
+SiHa,Palbociclib,0.015625,4.0,"CDK4, CDK6",Cell cycle,4.287043
+HeLa,Palbociclib,0.015625,4.0,"CDK4, CDK6",Cell cycle,3.416367
+Ca-Ski,Dactolisib,0.000977,2.0,"PI3K (class 1), MTORC1, MTORC2",PI3K/MTOR signaling,-2.621058
+SiHa,Dactolisib,0.000977,2.0,"PI3K (class 1), MTORC1, MTORC2",PI3K/MTOR signaling,-1.530907
+HeLa,Dactolisib,0.000977,2.0,"PI3K (class 1), MTORC1, MTORC2",PI3K/MTOR signaling,-1.513548
+Ca-Ski,Pictilisib,0.015625,4.0,PI3K (class 1),PI3K/MTOR signaling,0.522433
+SiHa,Pictilisib,0.015625,4.0,PI3K (class 1),PI3K/MTOR signaling,2.970901
+HeLa,Pictilisib,0.015625,4.0,PI3K (class 1),PI3K/MTOR signaling,2.743679
+Ca-Ski,AZD8055,0.007813,2.0,"MTORC1, MTORC2",PI3K/MTOR signaling,0.092689
+SiHa,AZD8055,0.007813,2.0,"MTORC1, MTORC2",PI3K/MTOR signaling,1.037588
+HeLa,AZD8055,0.007813,2.0,"MTORC1, MTORC2",PI3K/MTOR signaling,1.306616
+Ca-Ski,PD0325901,0.000977,2.0,"MEK1, MEK2",ERK MAPK signaling,-1.28118
+SiHa,PD0325901,0.000977,2.0,"MEK1, MEK2",ERK MAPK signaling,-1.673818
+HeLa,PD0325901,0.000977,2.0,"MEK1, MEK2",ERK MAPK signaling,-0.448044
+Ca-Ski,SB590885,0.019531,5.0,BRAF,ERK MAPK signaling,4.389227
+SiHa,SB590885,0.019531,5.0,BRAF,ERK MAPK signaling,4.692576
+HeLa,SB590885,0.019531,5.0,BRAF,ERK MAPK signaling,3.840529
+Ca-Ski,Selumetinib,0.015625,4.0,"MEK1, MEK2",ERK MAPK signaling,3.791151
+SiHa,Selumetinib,0.015625,4.0,"MEK1, MEK2",ERK MAPK signaling,4.455286
+HeLa,Selumetinib,0.015625,4.0,"MEK1, MEK2",ERK MAPK signaling,2.734115
+Ca-Ski,AZD6482,0.019531,5.0,PIK3CB,PI3K/MTOR signaling,3.363715
+SiHa,AZD6482,0.019531,5.0,PIK3CB,PI3K/MTOR signaling,4.62023
+HeLa,AZD6482,0.019531,5.0,PIK3CB,PI3K/MTOR signaling,3.267073
+Ca-Ski,CCT007093,0.025781,6.6,PPM1D,Cell cycle,4.41868
+SiHa,CCT007093,0.025781,6.6,PPM1D,Cell cycle,4.970208
+HeLa,CCT007093,0.025781,6.6,PPM1D,Cell cycle,3.967159
+Ca-Ski,EHT-1864,0.039063,10.0,"RAC1, RAC2, RAC3",Cytoskeleton,4.250238
+SiHa,EHT-1864,0.039063,10.0,"RAC1, RAC2, RAC3",Cytoskeleton,5.116513
+HeLa,EHT-1864,0.039063,10.0,"RAC1, RAC2, RAC3",Cytoskeleton,3.632087
+Ca-Ski,CRT0105950,0.039063,10.0,"JNK1, JNK2, JNK3",JNK and p38 signaling,3.110443
+SiHa,CRT0105950,0.039063,10.0,"JNK1, JNK2, JNK3",JNK and p38 signaling,3.470621
+HeLa,CRT0105950,0.039063,10.0,"JNK1, JNK2, JNK3",JNK and p38 signaling,2.268701
+Ca-Ski,CRT0105446,0.039063,10.0,"mTOR, LCK",PI3K/MTOR signaling,3.43104
+SiHa,CRT0105446,0.039063,10.0,"mTOR, LCK",PI3K/MTOR signaling,2.800785
+HeLa,CRT0105446,0.039063,10.0,"mTOR, LCK",PI3K/MTOR signaling,3.572009
+Ca-Ski,Avagacestat,0.019531,5.0,"Amyloid beta20, Amyloid beta40",Other,3.414111
+SiHa,Avagacestat,0.019531,5.0,"Amyloid beta20, Amyloid beta40",Other,3.924434
+HeLa,Avagacestat,0.019531,5.0,"Amyloid beta20, Amyloid beta40",Other,3.688536
+Ca-Ski,BMS-536924,0.015625,4.0,"IGF1R, IR",IGF1R signaling,2.274023
+SiHa,BMS-536924,0.015625,4.0,"IGF1R, IR",IGF1R signaling,3.233327
+HeLa,BMS-536924,0.015625,4.0,"IGF1R, IR",IGF1R signaling,1.229646
+Ca-Ski,Cetuximab,0.257031,65.8,EGFR,EGFR signaling,5.598512
+SiHa,Cetuximab,0.257031,65.8,EGFR,EGFR signaling,7.129572
+HeLa,Cetuximab,0.257031,65.8,EGFR,EGFR signaling,6.135683
+Ca-Ski,FS106,0.039063,10.0,CHEK1,Cell cycle,-0.188352
+SiHa,FS106,0.039063,10.0,CHEK1,Cell cycle,3.166512
+HeLa,FS106,0.039063,10.0,CHEK1,Cell cycle,1.2596
+Ca-Ski,PF-4708671,0.039063,10.0,S6K1,PI3K/MTOR signaling,4.999241
+SiHa,PF-4708671,0.039063,10.0,S6K1,PI3K/MTOR signaling,5.385724
+HeLa,PF-4708671,0.039063,10.0,S6K1,PI3K/MTOR signaling,3.993709
+Ca-Ski,Serdemetan,0.039063,10.0,MDM2,p53 pathway,1.959129
+SiHa,Serdemetan,0.039063,10.0,MDM2,p53 pathway,3.184516
+HeLa,Serdemetan,0.039063,10.0,MDM2,p53 pathway,2.777422
+Ca-Ski,AZD4547,0.039063,10.0,"FGRF1, FGFR2, FGFR3",RTK signaling,2.368257
+SiHa,AZD4547,0.039063,10.0,"FGRF1, FGFR2, FGFR3",RTK signaling,3.519076
+HeLa,AZD4547,0.039063,10.0,"FGRF1, FGFR2, FGFR3",RTK signaling,1.144868
+Ca-Ski,Capivasertib,0.117188,30.0,AKT,PI3K/MTOR signaling,2.36623
+SiHa,Capivasertib,0.117188,30.0,AKT,PI3K/MTOR signaling,6.198136
+HeLa,Capivasertib,0.117188,30.0,AKT,PI3K/MTOR signaling,4.478358
+Ca-Ski,TW 37,0.019531,10.0,"BCL2, BCL-XL, MCL1",Apoptosis regulation,-1.028502
+SiHa,TW 37,0.019531,10.0,"BCL2, BCL-XL, MCL1",Apoptosis regulation,-1.153335
+HeLa,TW 37,0.019531,10.0,"BCL2, BCL-XL, MCL1",Apoptosis regulation,-1.177018
+Ca-Ski,CCT-018159,0.039063,10.0,HSP90,Protein stability and degradation,2.138545
+SiHa,CCT-018159,0.039063,10.0,HSP90,Protein stability and degradation,3.813763
+HeLa,CCT-018159,0.039063,10.0,HSP90,Protein stability and degradation,3.49291
+Ca-Ski,Rucaparib,0.019531,5.0,"PARP1, PARP2",Genome integrity,3.781599
+SiHa,Rucaparib,0.019531,5.0,"PARP1, PARP2",Genome integrity,4.69205
+HeLa,Rucaparib,0.019531,5.0,"PARP1, PARP2",Genome integrity,3.840529
+Ca-Ski,CRT0160829,0.078125,20.0,CDC7,DNA replication,2.712325
+SiHa,CRT0160829,0.078125,20.0,CDC7,DNA replication,6.078871
+HeLa,CRT0160829,0.078125,20.0,CDC7,DNA replication,2.833161
+Ca-Ski,AZ20,0.039063,10.0,ATR,Genome integrity,0.194578
+SiHa,AZ20,0.039063,10.0,ATR,Genome integrity,2.872177
+HeLa,AZ20,0.039063,10.0,ATR,Genome integrity,1.027383
+Ca-Ski,KU-60019,0.039063,10.0,ATM,Genome integrity,1.460815
+SiHa,KU-60019,0.039063,10.0,ATM,Genome integrity,4.89597
+HeLa,KU-60019,0.039063,10.0,ATM,Genome integrity,3.038206
+Ca-Ski,FS112,0.019531,10.0,KS6B1 (p70S6K),PI3K/MTOR signaling,-0.171068
+SiHa,FS112,0.019531,10.0,KS6B1 (p70S6K),PI3K/MTOR signaling,1.733199
+HeLa,FS112,0.019531,10.0,KS6B1 (p70S6K),PI3K/MTOR signaling,2.076864
+Ca-Ski,CCT245232,0.000781,0.2,HSF1,Unclassified,-3.17303
+SiHa,CCT245232,0.000781,0.2,HSF1,Unclassified,-1.039055
+HeLa,CCT245232,0.000781,0.2,HSF1,Unclassified,-2.437877
+Ca-Ski,CCT245467,0.000781,0.2,HSF1,Unclassified,-2.36768
+SiHa,CCT245467,0.000781,0.2,HSF1,Unclassified,-2.004496
+HeLa,CCT245467,0.000781,0.2,HSF1,Unclassified,-0.521115
+Ca-Ski,GSK269962A,0.019531,5.0,"ROCK1, ROCK2",Cytoskeleton,0.194985
+SiHa,GSK269962A,0.019531,5.0,"ROCK1, ROCK2",Cytoskeleton,2.575529
+HeLa,GSK269962A,0.019531,5.0,"ROCK1, ROCK2",Cytoskeleton,0.807553
+Ca-Ski,SB505124,0.039063,10.0,"TGFBR1, ACVR1B, ACVR1C",RTK signaling,4.089236
+SiHa,SB505124,0.039063,10.0,"TGFBR1, ACVR1B, ACVR1C",RTK signaling,5.335831
+HeLa,SB505124,0.039063,10.0,"TGFBR1, ACVR1B, ACVR1C",RTK signaling,2.498763
+Ca-Ski,Tamoxifen,0.019531,5.0,ESR1,Hormone-related,3.701626
+SiHa,Tamoxifen,0.019531,5.0,ESR1,Hormone-related,4.529265
+HeLa,Tamoxifen,0.019531,5.0,ESR1,Hormone-related,3.276178
+Ca-Ski,JQ1,0.003906,1.0,"BRD2, BRD3, BRD4, BRDT",Chromatin other,-1.503087
+SiHa,JQ1,0.003906,1.0,"BRD2, BRD3, BRD4, BRDT",Chromatin other,-0.886686
+HeLa,JQ1,0.003906,1.0,"BRD2, BRD3, BRD4, BRDT",Chromatin other,0.483634
+Ca-Ski,PFI-1,0.039063,10.0,BRD4,Chromatin other,1.156376
+SiHa,PFI-1,0.039063,10.0,BRD4,Chromatin other,1.828788
+HeLa,PFI-1,0.039063,10.0,BRD4,Chromatin other,2.706204
+Ca-Ski,IOX2,0.000391,0.1,EGLN1,Other,0.247839
+SiHa,IOX2,0.000391,0.1,EGLN1,Other,0.09823
+HeLa,IOX2,0.000391,0.1,EGLN1,Other,-0.142213
+Ca-Ski,I-BET-151,0.039063,10.0,"BRD2, BRD3, BRD4",Chromatin other,-0.370867
+SiHa,I-BET-151,0.039063,10.0,"BRD2, BRD3, BRD4",Chromatin other,0.28807
+HeLa,I-BET-151,0.039063,10.0,"BRD2, BRD3, BRD4",Chromatin other,1.788233
+Ca-Ski,UNC0638,0.078125,20.0,G9a and GLP methyltransferases,Chromatin histone methylation,1.669181
+SiHa,UNC0638,0.078125,20.0,G9a and GLP methyltransferases,Chromatin histone methylation,5.36019
+HeLa,UNC0638,0.078125,20.0,G9a and GLP methyltransferases,Chromatin histone methylation,4.406314
+Ca-Ski,YK-4-279,0.039063,10.0,RNA helicase A,Other,0.078446
+SiHa,YK-4-279,0.039063,10.0,RNA helicase A,Other,2.2856
+HeLa,YK-4-279,0.039063,10.0,RNA helicase A,Other,0.31946
+Ca-Ski,CHIR-99021,0.039063,10.0,"GSK3A, GSK3B",WNT signaling,3.17369
+SiHa,CHIR-99021,0.039063,10.0,"GSK3A, GSK3B",WNT signaling,2.763742
+HeLa,CHIR-99021,0.039063,10.0,"GSK3A, GSK3B",WNT signaling,4.462957
+Ca-Ski,(5Z)-7-Oxozeaenol,0.039063,10.0,TAK1,"Other, kinases",0.854161
+SiHa,(5Z)-7-Oxozeaenol,0.039063,10.0,TAK1,"Other, kinases",0.719885
+HeLa,(5Z)-7-Oxozeaenol,0.039063,10.0,TAK1,"Other, kinases",0.441353
+Ca-Ski,Piperlongumine,0.039063,10.0,Induces reactive oxygen species,Other,0.388352
+SiHa,Piperlongumine,0.039063,10.0,Induces reactive oxygen species,Other,0.950898
+HeLa,Piperlongumine,0.039063,10.0,Induces reactive oxygen species,Other,0.368465
+Ca-Ski,Daporinad,0.003906,1.0,NAMPT,Metabolism,-2.01057
+SiHa,Daporinad,0.003906,1.0,NAMPT,Metabolism,-5.20519
+HeLa,Daporinad,0.003906,1.0,NAMPT,Metabolism,-4.833443
+Ca-Ski,N22899-6-C1,0.039063,10.0,Peptidyl arginine deaminase (PAD),Unclassified,2.957349
+SiHa,N22899-6-C1,0.039063,10.0,Peptidyl arginine deaminase (PAD),Unclassified,4.684774
+HeLa,N22899-6-C1,0.039063,10.0,Peptidyl arginine deaminase (PAD),Unclassified,3.428551
+Ca-Ski,N23918-95-7,0.039063,10.0,JMJ histone demethylase,Chromatin histone methylation,4.226339
+SiHa,N23918-95-7,0.039063,10.0,JMJ histone demethylase,Chromatin histone methylation,4.816012
+HeLa,N23918-95-7,0.039063,10.0,JMJ histone demethylase,Chromatin histone methylation,3.26259
+Ca-Ski,N24798-49-A1,0.039063,10.0,JMJ histone demethylase,Chromatin histone methylation,3.841521
+SiHa,N24798-49-A1,0.039063,10.0,JMJ histone demethylase,Chromatin histone methylation,5.18599
+HeLa,N24798-49-A1,0.039063,10.0,JMJ histone demethylase,Chromatin histone methylation,3.342592
+Ca-Ski,GSK-J4,0.117188,30.0,KDM6B,Chromatin histone methylation,2.466339
+SiHa,GSK-J4,0.117188,30.0,KDM6B,Chromatin histone methylation,2.868112
+HeLa,GSK-J4,0.117188,30.0,KDM6B,Chromatin histone methylation,2.619794
+Ca-Ski,Talazoparib,0.039063,10.0,"PARP1, PARP2",Genome integrity,1.698328
+SiHa,Talazoparib,0.039063,10.0,"PARP1, PARP2",Genome integrity,2.95448
+HeLa,Talazoparib,0.039063,10.0,"PARP1, PARP2",Genome integrity,1.127315
+Ca-Ski,rTRAIL,0.000391,0.1,TRAIL receptor agonist,Apoptosis regulation,-2.799976
+SiHa,rTRAIL,0.000391,0.1,TRAIL receptor agonist,Apoptosis regulation,0.595737
+HeLa,rTRAIL,0.000391,0.1,TRAIL receptor agonist,Apoptosis regulation,-0.142767
+Ca-Ski,UNC1215,0.003906,1.0,L3MBTL3,Chromatin other,2.424527
+SiHa,UNC1215,0.003906,1.0,L3MBTL3,Chromatin other,2.950578
+HeLa,UNC1215,0.003906,1.0,L3MBTL3,Chromatin other,1.961701
+Ca-Ski,UNC0642,0.001953,0.5,"G9A, GLP",Chromatin histone methylation,1.2111
+SiHa,UNC0642,0.001953,0.5,"G9A, GLP",Chromatin histone methylation,2.2515
+HeLa,UNC0642,0.001953,0.5,"G9A, GLP",Chromatin histone methylation,1.352225
+Ca-Ski,SGC0946,0.001953,0.5,DOT1L,Chromatin histone methylation,1.792569
+SiHa,SGC0946,0.001953,0.5,DOT1L,Chromatin histone methylation,2.236378
+HeLa,SGC0946,0.001953,0.5,DOT1L,Chromatin histone methylation,1.061922
+Ca-Ski,ICL1100013,0.078125,20.0,N-myristoyltransferase 1/2,Other,-0.114724
+SiHa,ICL1100013,0.078125,20.0,N-myristoyltransferase 1/2,Other,2.200666
+HeLa,ICL1100013,0.078125,20.0,N-myristoyltransferase 1/2,Other,0.336674
+Ca-Ski,XAV939,0.019531,5.0,"TNKS1, TNKS2",WNT signaling,3.00634
+SiHa,XAV939,0.019531,5.0,"TNKS1, TNKS2",WNT signaling,2.694913
+HeLa,XAV939,0.019531,5.0,"TNKS1, TNKS2",WNT signaling,1.773781
+Ca-Ski,965-D2,0.039063,10.0,"MKNK1, MKNK2, PIM1, PIM3","Other, kinases",2.456734
+SiHa,965-D2,0.039063,10.0,"MKNK1, MKNK2, PIM1, PIM3","Other, kinases",3.034211
+HeLa,965-D2,0.039063,10.0,"MKNK1, MKNK2, PIM1, PIM3","Other, kinases",2.797002
+Ca-Ski,993-D2,0.039063,10.0,"MKNK1, MKNK2","Other, kinases",3.911603
+SiHa,993-D2,0.039063,10.0,"MKNK1, MKNK2","Other, kinases",4.991805
+HeLa,993-D2,0.039063,10.0,"MKNK1, MKNK2","Other, kinases",4.462788
+Ca-Ski,BAY ACCi,0.039063,10.0,ACACA,Metabolism,4.199664
+SiHa,BAY ACCi,0.039063,10.0,ACACA,Metabolism,5.042273
+HeLa,BAY ACCi,0.039063,10.0,ACACA,Metabolism,3.124833
+Ca-Ski,BAY AKT1,0.039063,10.0,"AKT1, AKT2, AKT3",Apoptosis regulation,1.031968
+SiHa,BAY AKT1,0.039063,10.0,"AKT1, AKT2, AKT3",Apoptosis regulation,3.986909
+HeLa,BAY AKT1,0.039063,10.0,"AKT1, AKT2, AKT3",Apoptosis regulation,3.390703
+Ca-Ski,BAY-HDAC11_1,0.039063,10.0,HDAC11,Chromatin histone acetylation,-0.842932
+SiHa,BAY-HDAC11_1,0.039063,10.0,HDAC11,Chromatin histone acetylation,0.9956
+HeLa,BAY-HDAC11_1,0.039063,10.0,HDAC11,Chromatin histone acetylation,-0.64362
+Ca-Ski,BAY-HDAC11_2,0.039063,10.0,HDAC11,Chromatin histone acetylation,0.681465
+SiHa,BAY-HDAC11_2,0.039063,10.0,HDAC11,Chromatin histone acetylation,1.760656
+HeLa,BAY-HDAC11_2,0.039063,10.0,HDAC11,Chromatin histone acetylation,0.723393
+Ca-Ski,BAY-HDAC11_4,0.039063,10.0,HDAC11,Chromatin histone acetylation,2.654088
+SiHa,BAY-HDAC11_4,0.039063,10.0,HDAC11,Chromatin histone acetylation,4.233632
+HeLa,BAY-HDAC11_4,0.039063,10.0,HDAC11,Chromatin histone acetylation,2.631275
+Ca-Ski,BAY-MPS1,0.011719,3.0,MPS1,Mitosis,-0.953524
+SiHa,BAY-MPS1,0.011719,3.0,MPS1,Mitosis,1.304241
+HeLa,BAY-MPS1,0.011719,3.0,MPS1,Mitosis,-0.120537
+Ca-Ski,PLX-4720,0.039063,10.0,BRAF,ERK MAPK signaling,3.39853
+SiHa,PLX-4720,0.039063,10.0,BRAF,ERK MAPK signaling,5.341183
+HeLa,PLX-4720,0.039063,10.0,BRAF,ERK MAPK signaling,3.830783
+Ca-Ski,Trametinib,0.003906,1.0,"MEK1, MEK2",ERK MAPK signaling,0.117279
+SiHa,Trametinib,0.003906,1.0,"MEK1, MEK2",ERK MAPK signaling,0.749056
+HeLa,Trametinib,0.003906,1.0,"MEK1, MEK2",ERK MAPK signaling,-1.068271
+Ca-Ski,Dabrafenib,0.039063,10.0,BRAF,ERK MAPK signaling,3.723181
+SiHa,Dabrafenib,0.039063,10.0,BRAF,ERK MAPK signaling,5.099374
+HeLa,Dabrafenib,0.039063,10.0,BRAF,ERK MAPK signaling,4.447405
+Ca-Ski,Temozolomide,0.117188,30.0,DNA alkylating agent,DNA replication,4.505013
+SiHa,Temozolomide,0.117188,30.0,DNA alkylating agent,DNA replication,6.217685
+HeLa,Temozolomide,0.117188,30.0,DNA alkylating agent,DNA replication,5.461002
+Ca-Ski,Afatinib,0.039063,10.0,"EGFR, ERBB2",EGFR signaling,2.419734
+SiHa,Afatinib,0.039063,10.0,"EGFR, ERBB2",EGFR signaling,4.768746
+HeLa,Afatinib,0.039063,10.0,"EGFR, ERBB2",EGFR signaling,4.397281
+Ca-Ski,Bleomycin (50 uM),0.195313,50.0,dsDNA break induction,DNA replication,0.118567
+SiHa,Bleomycin (50 uM),0.195313,50.0,dsDNA break induction,DNA replication,3.287021
+HeLa,Bleomycin (50 uM),0.195313,50.0,dsDNA break induction,DNA replication,2.041427
+Ca-Ski,ZL109,0.039063,10.0,DNA damage,Unclassified,0.048779
+SiHa,ZL109,0.039063,10.0,DNA damage,Unclassified,-1.426052
+HeLa,ZL109,0.039063,10.0,DNA damage,Unclassified,-0.160722
+Ca-Ski,AZD3514,0.039063,10.0,AR,Hormone-related,1.942311
+SiHa,AZD3514,0.039063,10.0,AR,Hormone-related,2.310834
+HeLa,AZD3514,0.039063,10.0,AR,Hormone-related,3.538021
+Ca-Ski,Doxorubicin,0.019531,5.0,Anthracycline,DNA replication,-3.174363
+SiHa,Doxorubicin,0.019531,5.0,Anthracycline,DNA replication,-1.543018
+HeLa,Doxorubicin,0.019531,5.0,Anthracycline,DNA replication,-2.351014
+Ca-Ski,Bleomycin (10 uM),0.039063,10.0,dsDNA break induction,DNA replication,-0.289629
+SiHa,Bleomycin (10 uM),0.039063,10.0,dsDNA break induction,DNA replication,2.615413
+HeLa,Bleomycin (10 uM),0.039063,10.0,dsDNA break induction,DNA replication,2.173673
+Ca-Ski,Gemcitabine,0.000195,0.05,Pyrimidine antimetabolite,DNA replication,-4.782726
+SiHa,Gemcitabine,0.000195,0.05,Pyrimidine antimetabolite,DNA replication,-3.175713
+HeLa,Gemcitabine,0.000195,0.05,Pyrimidine antimetabolite,DNA replication,-4.637036
+Ca-Ski,AZD6738,0.039063,10.0,ATR,Genome integrity,1.37401
+SiHa,AZD6738,0.039063,10.0,ATR,Genome integrity,2.584436
+HeLa,AZD6738,0.039063,10.0,ATR,Genome integrity,1.825492
+Ca-Ski,AZD5438,0.039063,10.0,CDK2,Cell cycle,-0.673399
+SiHa,AZD5438,0.039063,10.0,CDK2,Cell cycle,-0.022936
+HeLa,AZD5438,0.039063,10.0,CDK2,Cell cycle,-0.257931
+Ca-Ski,AZD7762,0.039063,10.0,"CHEK1, CHEK2",Cell cycle,-1.628712
+SiHa,AZD7762,0.039063,10.0,"CHEK1, CHEK2",Cell cycle,0.94643
+HeLa,AZD7762,0.039063,10.0,"CHEK1, CHEK2",Cell cycle,-0.08814
+Ca-Ski,AZD6094,0.009766,2.5,MET,RTK signaling,3.467819
+SiHa,AZD6094,0.009766,2.5,MET,RTK signaling,3.687249
+HeLa,AZD6094,0.009766,2.5,MET,RTK signaling,3.076662
+Ca-Ski,Dyrk1b_0191,0.039063,10.0,DYRK1B,"Other, kinases",1.707267
+SiHa,Dyrk1b_0191,0.039063,10.0,DYRK1B,"Other, kinases",2.738946
+HeLa,Dyrk1b_0191,0.039063,10.0,DYRK1B,"Other, kinases",2.101769
+Ca-Ski,AZD4877,0.000152,0.625,EG5,Mitosis,-5.586723
+SiHa,AZD4877,0.000152,0.625,EG5,Mitosis,-2.867475
+HeLa,AZD4877,0.000152,0.625,EG5,Mitosis,-3.951555
+Ca-Ski,EphB4_9721,0.039063,10.0,EPHB4,RTK signaling,1.147945
+SiHa,EphB4_9721,0.039063,10.0,EPHB4,RTK signaling,3.952621
+HeLa,EphB4_9721,0.039063,10.0,EPHB4,RTK signaling,2.509599
+Ca-Ski,Fulvestrant,0.039063,10.0,ESR1,Hormone-related,3.610644
+SiHa,Fulvestrant,0.039063,10.0,ESR1,Hormone-related,4.320673
+HeLa,Fulvestrant,0.039063,10.0,ESR1,Hormone-related,3.581842
+Ca-Ski,AZD8931,0.039063,10.0,"EGFR, ERBB2, ERBB3",RTK signaling,3.021804
+SiHa,AZD8931,0.039063,10.0,"EGFR, ERBB2, ERBB3",RTK signaling,4.31361
+HeLa,AZD8931,0.039063,10.0,"EGFR, ERBB2, ERBB3",RTK signaling,4.361058
+Ca-Ski,FEN1_3940,0.039063,10.0,FEN1,Genome integrity,1.696679
+SiHa,FEN1_3940,0.039063,10.0,FEN1,Genome integrity,2.146721
+HeLa,FEN1_3940,0.039063,10.0,FEN1,Genome integrity,1.178495
+Ca-Ski,FGFR_0939,0.009766,2.5,FGFR4,RTK signaling,1.148808
+SiHa,FGFR_0939,0.009766,2.5,FGFR4,RTK signaling,1.637888
+HeLa,FGFR_0939,0.009766,2.5,FGFR4,RTK signaling,1.272896
+Ca-Ski,FGFR_3831,0.039063,10.0,"FGFR1, FGFR2, FGFR3, FGFR4",RTK signaling,1.678728
+SiHa,FGFR_3831,0.039063,10.0,"FGFR1, FGFR2, FGFR3, FGFR4",RTK signaling,2.92921
+HeLa,FGFR_3831,0.039063,10.0,"FGFR1, FGFR2, FGFR3, FGFR4",RTK signaling,1.357683
+Ca-Ski,BPTES,0.039063,10.0,GLS,Other,1.185071
+SiHa,BPTES,0.039063,10.0,GLS,Other,4.552766
+HeLa,BPTES,0.039063,10.0,GLS,Other,3.390888
+Ca-Ski,AZD7969,0.039063,10.0,GSK3B,WNT signaling,1.524964
+SiHa,AZD7969,0.039063,10.0,GSK3B,WNT signaling,2.463377
+HeLa,AZD7969,0.039063,10.0,GSK3B,WNT signaling,1.902568
+Ca-Ski,AZD5582,0.039063,10.0,IAP,Other,0.766089
+SiHa,AZD5582,0.039063,10.0,IAP,Other,3.632631
+HeLa,AZD5582,0.039063,10.0,IAP,Other,3.390641
+Ca-Ski,IAP_5620,0.039063,10.0,IAP,Other,2.817053
+SiHa,IAP_5620,0.039063,10.0,IAP,Other,5.303522
+HeLa,IAP_5620,0.039063,10.0,IAP,Other,4.46253
+Ca-Ski,IAP_7638,0.039063,10.0,IAP,Other,2.188142
+SiHa,IAP_7638,0.039063,10.0,IAP,Other,5.507011
+HeLa,IAP_7638,0.039063,10.0,IAP,Other,4.390959
+Ca-Ski,IGFR_3801,0.039063,10.0,IGFR1,IGF1R signaling,-1.283927
+SiHa,IGFR_3801,0.039063,10.0,IGFR1,IGF1R signaling,0.651486
+HeLa,IGFR_3801,0.039063,10.0,IGFR1,IGF1R signaling,-2.724239
+Ca-Ski,AZD1480,0.009766,2.5,"JAK1, JAK2","Other, kinases",1.259746
+SiHa,AZD1480,0.009766,2.5,"JAK1, JAK2","Other, kinases",2.037483
+HeLa,AZD1480,0.009766,2.5,"JAK1, JAK2","Other, kinases",-0.155084
+Ca-Ski,JAK1_3715,0.039063,10.0,JAK1,"Other, kinases",4.532039
+SiHa,JAK1_3715,0.039063,10.0,JAK1,"Other, kinases",4.95196
+HeLa,JAK1_3715,0.039063,10.0,JAK1,"Other, kinases",4.165442
+Ca-Ski,JAK3_7406,0.039063,10.0,JAK3,"Other, kinases",1.963008
+SiHa,JAK3_7406,0.039063,10.0,JAK3,"Other, kinases",2.616326
+HeLa,JAK3_7406,0.039063,10.0,JAK3,"Other, kinases",3.215251
+Ca-Ski,MCT1_6447,0.039063,10.0,MCT1,Cell cycle,4.853808
+SiHa,MCT1_6447,0.039063,10.0,MCT1,Cell cycle,5.240446
+HeLa,MCT1_6447,0.039063,10.0,MCT1,Cell cycle,4.46263
+Ca-Ski,MCT4_1422,0.039063,10.0,MCT4,Other,3.50733
+SiHa,MCT4_1422,0.039063,10.0,MCT4,Other,4.945256
+HeLa,MCT4_1422,0.039063,10.0,MCT4,Other,2.988299
+Ca-Ski,AZD2014,0.039063,10.0,"mTORC1, mTORC2",PI3K/MTOR signaling,-0.717008
+SiHa,AZD2014,0.039063,10.0,"mTORC1, mTORC2",PI3K/MTOR signaling,0.36284
+HeLa,AZD2014,0.039063,10.0,"mTORC1, mTORC2",PI3K/MTOR signaling,0.086693
+Ca-Ski,AZD8186,0.009766,2.5,"PI3Kbeta, PI3Kdelta",PI3K/MTOR signaling,1.207017
+SiHa,AZD8186,0.009766,2.5,"PI3Kbeta, PI3Kdelta",PI3K/MTOR signaling,2.306893
+HeLa,AZD8186,0.009766,2.5,"PI3Kbeta, PI3Kdelta",PI3K/MTOR signaling,1.609618
+Ca-Ski,AZD8835,0.039063,10.0,"PI3Kalpha, PI3Kdelta",PI3K/MTOR signaling,1.304494
+SiHa,AZD8835,0.039063,10.0,"PI3Kalpha, PI3Kdelta",PI3K/MTOR signaling,5.039363
+HeLa,AZD8835,0.039063,10.0,"PI3Kalpha, PI3Kdelta",PI3K/MTOR signaling,2.930035
+Ca-Ski,PI3Ka_4409,0.039063,10.0,"PI3Kalpha, PI3Kdelta",PI3K/MTOR signaling,1.674104
+SiHa,PI3Ka_4409,0.039063,10.0,"PI3Kalpha, PI3Kdelta",PI3K/MTOR signaling,4.842509
+HeLa,PI3Ka_4409,0.039063,10.0,"PI3Kalpha, PI3Kdelta",PI3K/MTOR signaling,3.221986
+Ca-Ski,AZD1208,0.039063,10.0,"PIM1, PIM2, PIM3","Other, kinases",3.500792
+SiHa,AZD1208,0.039063,10.0,"PIM1, PIM2, PIM3","Other, kinases",4.22746
+HeLa,AZD1208,0.039063,10.0,"PIM1, PIM2, PIM3","Other, kinases",2.847335
+Ca-Ski,PLK_6522,0.002441,0.625,"PLK1, PLK2, PLK3",Cell cycle,-5.041117
+SiHa,PLK_6522,0.002441,0.625,"PLK1, PLK2, PLK3",Cell cycle,-1.09435
+HeLa,PLK_6522,0.002441,0.625,"PLK1, PLK2, PLK3",Cell cycle,-2.936472
+Ca-Ski,RAF_9304,0.039063,10.0,"ARAF, BRAF, CRAF",ERK MAPK signaling,1.467782
+SiHa,RAF_9304,0.039063,10.0,"ARAF, BRAF, CRAF",ERK MAPK signaling,3.876605
+HeLa,RAF_9304,0.039063,10.0,"ARAF, BRAF, CRAF",ERK MAPK signaling,2.172565
+Ca-Ski,PARP_9495,0.009766,2.5,"PARP1, PARP2, PARP7",Genome integrity,1.006889
+SiHa,PARP_9495,0.009766,2.5,"PARP1, PARP2, PARP7",Genome integrity,1.712074
+HeLa,PARP_9495,0.009766,2.5,"PARP1, PARP2, PARP7",Genome integrity,0.409548
+Ca-Ski,PARP_0108,0.009766,2.5,"PARP1, PARP2, PARP6",Genome integrity,-1.246619
+SiHa,PARP_0108,0.009766,2.5,"PARP1, PARP2, PARP6",Genome integrity,1.214605
+HeLa,PARP_0108,0.009766,2.5,"PARP1, PARP2, PARP6",Genome integrity,-0.797837
+Ca-Ski,PARP_9482,0.009766,2.5,"PARP1, PARP2, PARP5a",Genome integrity,-1.540066
+SiHa,PARP_9482,0.009766,2.5,"PARP1, PARP2, PARP5a",Genome integrity,0.249496
+HeLa,PARP_9482,0.009766,2.5,"PARP1, PARP2, PARP5a",Genome integrity,-1.018344
+Ca-Ski,TANK_1366,0.009766,2.5,"Tankyrase 1/2 (PARP5a, PARP5b)",Genome integrity,2.166916
+SiHa,TANK_1366,0.009766,2.5,"Tankyrase 1/2 (PARP5a, PARP5b)",Genome integrity,2.998394
+HeLa,TANK_1366,0.009766,2.5,"Tankyrase 1/2 (PARP5a, PARP5b)",Genome integrity,1.528939
+Ca-Ski,AZD1332,0.039063,10.0,"NTRK1, NTRK2, NTRK3",RTK signaling,2.000507
+SiHa,AZD1332,0.039063,10.0,"NTRK1, NTRK2, NTRK3",RTK signaling,1.426606
+HeLa,AZD1332,0.039063,10.0,"NTRK1, NTRK2, NTRK3",RTK signaling,0.934685
+Ca-Ski,TTK_3146,0.039063,10.0,TTK,Mitosis,2.159568
+SiHa,TTK_3146,0.039063,10.0,TTK,Mitosis,3.459957
+HeLa,TTK_3146,0.039063,10.0,TTK,Mitosis,2.181083
+Ca-Ski,SN-38,0.000195,0.05,TOP1,DNA replication,-9.716881
+SiHa,SN-38,0.000195,0.05,TOP1,DNA replication,-8.012512
+HeLa,SN-38,0.000195,0.05,TOP1,DNA replication,-8.356435
+Ca-Ski,SN-38,0.000195,0.1,TOP1,DNA replication,-5.409858
+SiHa,SN-38,0.000195,0.1,TOP1,DNA replication,-2.975723
+HeLa,SN-38,0.000195,0.1,TOP1,DNA replication,-5.140359
+Ca-Ski,Olaparib,0.039063,10.0,"PARP1, PARP2",Genome integrity,2.920644
+SiHa,Olaparib,0.039063,10.0,"PARP1, PARP2",Genome integrity,3.734219
+HeLa,Olaparib,0.039063,10.0,"PARP1, PARP2",Genome integrity,3.039107
+Ca-Ski,Cisplatin,0.011719,3.0,DNA crosslinker,DNA replication,3.311371
+SiHa,Cisplatin,0.011719,3.0,DNA crosslinker,DNA replication,3.89059
+HeLa,Cisplatin,0.011719,3.0,DNA crosslinker,DNA replication,3.253935
+Ca-Ski,AZD4547,0.003906,1.0,"FGFR1, FGFR2, FGFR3",RTK signaling,1.685082
+SiHa,AZD4547,0.003906,1.0,"FGFR1, FGFR2, FGFR3",RTK signaling,1.467677
+HeLa,AZD4547,0.003906,1.0,"FGFR1, FGFR2, FGFR3",RTK signaling,-0.221529
+Ca-Ski,Selumetinib,0.015625,4.0,"MEK1, MEK2",ERK MAPK signaling,2.127999
+SiHa,Selumetinib,0.015625,4.0,"MEK1, MEK2",ERK MAPK signaling,3.036527
+HeLa,Selumetinib,0.015625,4.0,"MEK1, MEK2",ERK MAPK signaling,2.053953
+Ca-Ski,Bicalutamide,0.039063,10.0,AR,Hormone-related,4.132987
+SiHa,Bicalutamide,0.039063,10.0,AR,Hormone-related,4.561711
+HeLa,Bicalutamide,0.039063,10.0,AR,Hormone-related,4.168836
+Ca-Ski,Refametinib,0.019531,5.0,"MEK1, MEK2",ERK MAPK signaling,2.38993
+SiHa,Refametinib,0.019531,5.0,"MEK1, MEK2",ERK MAPK signaling,2.45562
+HeLa,Refametinib,0.019531,5.0,"MEK1, MEK2",ERK MAPK signaling,1.403981
+Ca-Ski,Pictilisib,0.015625,4.0,PI3K (class 1),PI3K/MTOR signaling,-0.186914
+SiHa,Pictilisib,0.015625,4.0,PI3K (class 1),PI3K/MTOR signaling,1.667072
+HeLa,Pictilisib,0.015625,4.0,PI3K (class 1),PI3K/MTOR signaling,1.305402
+Ca-Ski,Pevonedistat,0.003906,1.0,NAE,Other,-0.922255
+SiHa,Pevonedistat,0.003906,1.0,NAE,Other,-1.271769
+HeLa,Pevonedistat,0.003906,1.0,NAE,Other,-0.792159
+Ca-Ski,PFI-3,0.039063,10.0,"PB1, SMARCA4, SMARCA2",Chromatin other,4.016872
+SiHa,PFI-3,0.039063,10.0,"PB1, SMARCA4, SMARCA2",Chromatin other,5.566187
+HeLa,PFI-3,0.039063,10.0,"PB1, SMARCA4, SMARCA2",Chromatin other,3.475891
+Ca-Ski,I-CBP112,0.039063,10.0,"EP300, CBP",Chromatin histone acetylation,3.961681
+SiHa,I-CBP112,0.039063,10.0,"EP300, CBP",Chromatin histone acetylation,3.78538
+HeLa,I-CBP112,0.039063,10.0,"EP300, CBP",Chromatin histone acetylation,4.462701
