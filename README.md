@@ -1,64 +1,126 @@
-Drug Response Prediction and Ranking using XGBoost
-About
+# Drug Response Prediction and Ranking using XGBoost
 
-This project focuses on predicting and ranking drug responses using machine learning. The work is based on the GDSC1 fitted dose response dataset and aims to understand how different drugs affect cancer cell lines.
+## About
 
-The project follows a step-by-step approach starting from data preprocessing and feature selection, moving to model comparison, and finally implementing an XGBoost model with explainability.
+This project focuses on predicting and ranking drug responses using machine learning. It is based on the **GDSC1 fitted dose response dataset**, which contains information about how different drugs affect cancer cell lines.
 
-Dataset
+The main goal is to understand drug effectiveness and rank them based on predicted response.
 
-Dataset used: GDSC1_fitted_dose_response_27Oct23
+The project follows a step-by-step approach starting from data preprocessing, moving to model comparison, and finally using an XGBoost model with explainability.
 
-The dataset has not been included in this repository due to its size. It can be downloaded from the official GDSC source and should be placed in the project folder before running the notebooks.
+---
 
-Project Workflow
-Data Preprocessing
+## Dataset
 
-The raw dataset is cleaned and prepared by handling missing values and formatting it for further analysis.
+Dataset used: **GDSC1_fitted_dose_response_27Oct23**
 
-Exploratory Data Analysis
+The dataset is not included in this repository due to its large size.
+You can download it from the official GDSC source and place it in the project folder before running the notebooks.
 
-Basic analysis is performed to understand the distribution and patterns in drug response data. Power BI is used for visualization.
+---
 
-Feature Selection
+## How it works
 
-Relevant features are selected to improve model performance and reduce unnecessary complexity.
+1. Raw dataset is cleaned and preprocessed
+2. Exploratory Data Analysis (EDA) is performed to understand patterns
+3. Important features are selected
+4. Multiple ML models are tested and compared
+5. Final model (XGBoost) is used for prediction and ranking
+6. Explainability techniques are applied to understand model decisions
 
-Model Comparison
+---
 
-Different machine learning models are tested and compared using appropriate evaluation metrics.
+## Workflow
 
-Final Model (XGBoost)
+### Data Preprocessing
 
-XGBoost is used for predicting and ranking drug responses due to its strong performance.
+* Handle missing values
+* Clean and format dataset
 
-Explainability
+### Exploratory Data Analysis
 
-Explainable AI techniques are applied to understand the model’s predictions and rankings.
+* Analyze trends and distributions
+* Visualized using Power BI
 
-Files Included
-data_preprocessing,_feature_selection,_model_comparision.ipynb
-Covers preprocessing, feature selection, and model comparison
-xgboost_drugRankingWithExplainableAI(5).ipynb
-Final model with ranking and explainability
-EDA_PREPROCESSED_DATASET.pbix.zip
-Power BI file for visual analysis
-preprocessed_data.csv
-Processed dataset used for training
-How to Run
-Download the dataset (GDSC1_fitted_dose_response_27Oct23)
-Place it in the project directory
-Open the notebooks using Jupyter Notebook or Google Colab
-Run the preprocessing and model comparison notebook
-Then run the XGBoost notebook
-Technologies Used
+### Feature Selection
 
-Python, Pandas, NumPy, Scikit-learn, XGBoost, Power BI
+* Select relevant features
+* Reduce unnecessary complexity
 
-Output
+### Model Comparison
 
-The project produces drug response predictions, ranks drugs based on effectiveness, and provides insights into model behavior through explainability techniques.
+* Train and evaluate multiple models
+* Compare performance using metrics
 
-Note
+### Final Model (XGBoost)
 
-The dataset path may need to be updated depending on your system. The preprocessed_data.csv file can be used directly if you want to skip preprocessing.
+* Used for prediction and ranking
+* Chosen due to strong performance
+
+### Explainability
+
+* Applied to understand predictions
+* Helps interpret model behavior
+
+---
+
+## Files
+
+* `data_preprocessing,_feature_selection,_model_comparision.ipynb`
+  → Covers preprocessing, feature selection, and model comparison
+
+* `xgboost_drugRankingWithExplainableAI(5).ipynb`
+  → Final model with ranking and explainability
+
+* `EDA_PREPROCESSED_DATASET.pbix.zip`
+  → Power BI file for visual analysis
+
+* `preprocessed_data.csv`
+  → Cleaned dataset used for training
+
+---
+
+## How to Run
+
+1. Download the dataset (**GDSC1_fitted_dose_response_27Oct23**)
+2. Place it in the project directory
+3. Open notebooks using Jupyter Notebook or Google Colab
+
+Run in this order:
+
+```text id="run123"
+1. data_preprocessing,_feature_selection,_model_comparision.ipynb
+2. xgboost_drugRankingWithExplainableAI(5).ipynb
+```
+
+---
+
+## Technologies Used
+
+* Python
+* Pandas, NumPy
+* Scikit-learn
+* XGBoost
+* Power BI
+
+---
+
+## Output
+
+* Predicts drug response
+* Ranks drugs based on effectiveness
+* Provides insights using explainability techniques
+
+---
+
+## Note
+
+* Dataset path may need to be updated based on your system
+* You can directly use `preprocessed_data.csv` if you want to skip preprocessing
+
+---
+
+
+## Final Note
+
+This project demonstrates how machine learning models like XGBoost can be used not only for prediction but also for ranking and interpretation in real-world biomedical data.
