@@ -69,7 +69,7 @@ You can download it from the official GDSC source and place it in the project fo
 * `data_preprocessing,_feature_selection,_model_comparision.ipynb`
   → Covers preprocessing, feature selection, and model comparison
 
-* `xgboost_drugRankingWithExplainableAI(5).ipynb`
+* `xgboost_drugRankingWithExplainableAI.ipynb`
   → Final model with ranking and explainability
 
 * `EDA_PREPROCESSED_DATASET.pbix.zip`
